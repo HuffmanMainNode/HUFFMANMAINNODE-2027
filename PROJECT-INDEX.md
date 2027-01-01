@@ -38,7 +38,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Research tooling / evidence-driven capability investigation
 - **Purpose:** Linux-first research workflow for identifying technology targets, studying public knowledge, mapping capabilities, and validating independent implementations.
 - **Known implementation:** Python package and CLI with bounded (1 MiB) JSON record reads, duplicate-key rejection, final-component no-follow open where supported, regular-file and modification checks, strict HTTP(S) URL parsing, and automated tests.
-- **Latest CI evidence:** Linux + Windows Python 3.10–3.12 matrix passed: https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53084336662
+- **Latest CI evidence:** Linux + Windows Python 3.10–3.12 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53092775185\n- **License:** MIT (root LICENSE and package metadata committed).\n- **Distribution:** Source and wheel artifacts plus SHA-256 manifest built and uploaded; no permanent GitHub Release published yet.
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** A complete reverse-engineering suite or production-ready universal analysis platform.
 
@@ -47,7 +47,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Target registry / research operations
 - **Purpose:** Structured records for authorized reverse-engineering targets, evidence, scope, and research status.
 - **Known implementation:** Local JSON registry validator and CLI with descriptor-based bounded reads, final-component no-follow open where supported, regular-file and modification checks, duplicate-key rejection, and symlink refusal.
-- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs on the bounded-input hardening commit: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53092778789\n- **License:** MIT (root LICENSE and package metadata committed).\n- **Distribution:** Source and wheel artifacts plus SHA-256 manifest built and uploaded; no permanent GitHub Release published yet.
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** Automated collection, target scanning, source authenticity verification, or a multi-user service.
 
@@ -64,7 +64,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence
 - **Category:** Reverse-engineering workbench / binary analysis
 - **Purpose:** Local-first, evidence-driven analysis workbench for authorized software, binary, firmware, protocol, and technical-artifact research.
-- **Known implementation:** Public pre-alpha design documentation and the Evidence-Guided Iterative Reconstruction (EGIR) research specification are in open PR #1.
+- **Known implementation:** Public pre-alpha design documentation and the Evidence-Guided Iterative Reconstruction (EGIR) research specification are in open PR #1.\n- **License:** MIT (root LICENSE committed).
 - **Validation:** Linux + Windows documentation checks passed both jobs: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53075936567
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
 - **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
