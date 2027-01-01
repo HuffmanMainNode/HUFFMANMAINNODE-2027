@@ -4,6 +4,8 @@
 **Baseline date:** 2027-01-01  
 **State:** evidence baseline recorded; not a stable software release.
 
+See the [01.01A Evidence Index](EVIDENCE-INDEX.md) for exact main commits and CI run links.
+
 This registry numbers campaign climbs so progress can be compared, audited and upgraded without rewriting history. Individual repositories retain their own SemVer and release cadence.
 
 ## Version stages
