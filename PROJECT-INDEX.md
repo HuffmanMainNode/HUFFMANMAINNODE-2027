@@ -113,17 +113,18 @@ The following repositories are reusable infrastructure components. Their current
 
 #### ZERG-TASK-CONTRACTS
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS
-- **Known implementation:** Versioned JSON Schema validation for task contracts and verification receipts; deterministic write-path conflict analysis; CLI and tests.
-- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53082729954
+- **Known implementation:** Versioned JSON Schema validation for task contracts and verification receipts; deterministic write-path conflict analysis; CLI and tests. Task Contract 0.2.0 now accepts optional unique required-capability identifiers for worker matching.
+- **Evidence:** The schema change passed all six Linux/Windows Python 3.11–3.13 jobs on commit a31406f2755d4f83094865c42e5fbdba21cea0df: https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53087238980
+- **Limit:** Capability labels are dispatch metadata, not proof of competence or authorization.
 - **Status:** IN DEVELOPMENT
 - **Limit:** Contract validation and conflict analysis do not themselves enforce sandbox, filesystem, or network isolation.
 
 #### ZERG-HIVE-CORE
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-HIVE-CORE
-- **Known implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, CLI and tests.
-- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53082734018
+- **Known implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, CLI and tests. New work adds required-capability matching for Task Contract 0.2.0 and hourly queue aging to reduce starvation of long-waiting lower-priority tasks.
+- **Evidence:** Earlier Linux/Windows Python 3.11–3.13 matrix passed: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53082734018. Capability and fairness changes are committed; latest exact-head Linux/Windows CI is pending at run #53087373595.
 - **Status:** IN DEVELOPMENT
-- **Limit:** Local scheduler only; no peer-to-peer transport or federation.
+- **Limit:** Capability matching relies on operator-provided worker declarations; no proof of competence, agent wellness, peer-to-peer transport, or federation.
 
 #### ZERG-RESOURCE-GOVERNOR
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR
