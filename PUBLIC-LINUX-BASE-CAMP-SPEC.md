@@ -1,6 +1,6 @@
 # HUFFMAN LINUX BASE CAMP — Public Workstation Specification
 
-**Status:** Architecture and build specification. Not a released installer.  
+**Status:** Active implementation specification. The public repository now contains an early installer and Rusty configuration CLI; it is not yet a complete workstation release.  
 **Target:** Independent, local-first Linux engineering and security workstation for beginners through advanced practitioners.
 
 ## Mission
@@ -166,6 +166,14 @@ The workstation may offer curated links and optional adapters to public reposito
 
 Private repositories, private issue data, and private credentials must never be embedded or fetched by the public installer.
 
+## Implementation status — 2027-01-01
+
+The public repository is [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP).
+
+**Implemented:** Ubuntu/Debian apt installer with five explicit profiles and dry-run; curated tool-catalog and public-ecosystem JSON manifests; Apache-2.0 license; Linux CI; Rusty CLI commands to create and inspect agent identity, swarm composition, and task-contract templates. The initial Rusty CLI and installer checks passed on commit `40686aec` (Actions run [53091450158](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53091450158)).
+
+**Not implemented yet:** strict TOML schema validation, task execution, a live AI model adapter, agent scheduler, sandboxed workers, live inter-agent communication, provider-independent model runtime, capability broker, secure update/rollback, signed release artifacts, SBOM/provenance pipeline, Fedora/Arch support, and independent security audit. Template inspection is a basic text check, not a security boundary.
+
 ## Current truth
 
-This document is a build specification. It does not claim an installer, complete toolchain, signed package, security certification, or released workstation currently exists. Implementation status must be tracked per module with exact commit and test evidence.
+This is an active build specification, not a released workstation. The current installer is an initial package bootstrap, not a complete hardened distribution. Rusty is a configuration scaffold, not an operational AI swarm. No security certification or military/state-level assurance is claimed. Implementation status must be tracked per module with exact commit and test evidence.
