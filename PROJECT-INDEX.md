@@ -82,8 +82,9 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/Open-Intelligence-Exchange
 - **Category:** Agent identity / signed messaging / evidence exchange protocol
 - **Purpose:** Local protocol primitives for independent agents and operators to exchange signed capability, task, result, and evidence messages with explicit trust and permission boundaries.
-- **Known implementation:** Ed25519 agent identity and signed cards/messages, restricted canonical JSON, optional X25519/HKDF/ChaCha20-Poly1305 envelopes, one-time prekeys, replay controls, SQLite peer-key/discovery stores, mutual-TLS transport, bounded peer exchange, and an independent two-process loopback demonstration.
-- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53086388871
+- **Known implementation:** Ed25519 agent identity and signed cards/messages, restricted canonical JSON, optional X25519/HKDF/ChaCha20-Poly1305 envelopes, one-time prekeys, replay controls, SQLite peer-key/discovery stores, mutual-TLS transport, bounded peer exchange, an independent two-process loopback demonstration, and a bounded Discord/Telegram/X community-message normalizer that always marks inbound records untrusted and review-required.
+- **Latest prior CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53086388871
+- **Current change:** Community intake normalizer and tests are committed; exact-head Linux/Windows Python 3.11–3.13 CI is pending at run #53088447681. No live platform adapter or webhook authentication is implemented.
 - **Status:** IN DEVELOPMENT — network transport and multi-node harness remain experimental and loopback-scoped.
 - **Not yet claimed:** WAN-ready federation, automatic peer trust, distributed consensus, hosted network service, or independent security certification.
 
