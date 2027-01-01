@@ -113,3 +113,10 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - ZERG-HIVE-CORE adds hourly queue aging to reduce starvation of long-waiting lower-priority tasks.
 - Hive exact-head Linux/Windows Python 3.11–3.13 verification is pending at run #53087373595; do not mark these scheduler changes verified until all six jobs pass.
 - Capability labels are operator-provided matching metadata, not proof of competence or authorization.
+
+
+## 2026-12-31 — Project Lazarus cross-platform CI
+
+- Expanded Project Lazarus OSINT CI to Linux and Windows across Python 3.10–3.13.
+- Exact-head run [#53087359749](https://github.com/HuffmanMainNode/Project_Lazarus_OSINT/actions/runs/53087359749) passed all eight jobs, including the read-only SQLite metadata audit.
+- Database provenance, accuracy, privacy, and publication authorization remain separate human-review gates; aggregate metadata and passing tests do not validate individual records.
