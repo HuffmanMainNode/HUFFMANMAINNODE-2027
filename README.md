@@ -29,6 +29,7 @@ This is not a repository-count contest. A project is not complete because its di
 | [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture for independently operated agent nodes. | Documentation only; no runtime released. |
 | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Local-first reverse-engineering and binary-analysis workbench. | Pre-alpha design in open PR; no analysis engine released. |
 | [Huffman Defensive Intelligence](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence) | Local evidence adapters and durable journal primitives. | Linux/Windows Python 3.11–3.13 matrix passed; local integration only, no WAN transport or distributed consensus. |
+| [Open Intelligence Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | Signed agent identity, encrypted message, and evidence exchange primitives. | Linux/Windows Python 3.11–3.13 matrix passed; experimental transport remains loopback-scoped. |
 | [Huffman Cyber Observatory](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory) | Local-first defensive security, cryptography, and SBOM intelligence. | Linux/Windows Python 3.11–3.13 matrix and reproducible build verification passed; no versioned release published. |
 | [Huffman Protocol](https://github.com/HuffmanMainNode/Huffman-Protocol) | Protocol registry, conformance validation, and evidence verification. | Linux/Windows Python 3.11–3.13 and A2A adapter CI passed; v0.1.0 remains a prerelease. |
 
