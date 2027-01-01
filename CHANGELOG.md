@@ -128,3 +128,9 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Removed the unnecessary pip cache setting because the dependency-free repository has no requirements file or pyproject.toml.
 - Exact-head run [#53087506914](https://github.com/HuffmanMainNode/Protocol-Helios/actions/runs/53087506914) passed all six jobs.
 - Catalog validation remains offline; it does not confirm that upstream repositories are currently available or authentic.
+
+
+### ZERG-HIVE-CORE exact-head verification correction
+
+- Capability-aware worker dispatch and hourly queue aging passed all six Linux/Windows Python 3.11–3.13 jobs on exact-head run #53087479931: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087479931
+- Subsequent worker lifecycle, cooldown, roster, and CLI changes are separate work and remain pending exact-head CI. Earlier failures were investigated; the cooldown claim path was corrected to return no task rather than raising for a temporarily ineligible worker.
