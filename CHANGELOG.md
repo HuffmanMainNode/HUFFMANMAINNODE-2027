@@ -16,3 +16,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Registered Huffman Reverse Intelligence (HRI) as a pre-alpha design project; its public documentation PR includes the Evidence-Guided Iterative Reconstruction (EGIR) research specification.
 - Recorded the HRI documentation workflow as passing while keeping the project status at design-only.
 - Explicitly avoided claims of Ghidra equivalence, engine implementation, or benchmark superiority.
+
+## 2026-12-31 — Cross-platform validation baseline
+
+- Expanded OPEN-CAPABILITY-LAB CI to Linux and Windows across Python 3.11–3.13; all six jobs passed.
+- Expanded REVERSE-ENGINEERING-TARGETS CI to Linux and Windows across Python 3.11–3.13; all six jobs passed.
+- Expanded HRI documentation checks to Linux and Windows; both jobs passed on the public documentation branch.
+- Confirmed OPEN-RESEARCH-GRID already runs Linux and Windows across Python 3.10–3.12; its latest observed matrix passed.
+- These checks validate only the code and documentation paths exercised by those workflows; no completed capability reconstruction or HRI analysis engine is claimed.
