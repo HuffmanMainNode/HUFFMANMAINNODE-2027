@@ -147,7 +147,7 @@ The following repositories are reusable infrastructure components. Their current
 #### ZERG-OBSERVATORY
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-OBSERVATORY
 - **Known implementation:** Append-only JSONL event ledger with SHA-256 hash-chain verification, JSON Schema validation, SQLite query projection, index rebuild, idempotent append, tamper detection, bounded event size, and concurrent append tests.
-- **Latest CI evidence:** A raw jsonschema validation exception was escaping the public append API; it is now normalized to the ledger's LedgerError domain type. The full test suite and CLI entrypoint passed after the fix: https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/actions/runs/53091499259
+- **Latest CI evidence:** A raw jsonschema validation exception was escaping the public append API; it is now normalized to the ledger's LedgerError domain type. The full test suite and CLI entrypoint passed after the fix: https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/actions/runs/53091862133
 - **Status:** IN DEVELOPMENT
 - **Limit:** The hash chain does not independently prove authorship, trusted time, or completeness. No WAN transport or independent security certification is claimed.
 
