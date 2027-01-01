@@ -143,3 +143,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Added CLI commands for worker lifecycle state and roster visibility.
 - Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087674813
 - Cooldown remains operator-controlled; automated workload-based cooldown policy and independent worker competence verification are future work.
+
+
+### ZERG-HIVE-CORE worker liveness verification
+
+- Added worker heartbeat timestamps, schema migration for existing Hive databases, and HEALTHY/STALE/UNKNOWN liveness reporting.
+- Added a worker-heartbeat CLI command; Hive does not run a background heartbeat daemon.
+- Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087886455
+- Added a non-mutating doctor diagnostics report for worker health, task states, capacity, stale workers, expired tasks, and review backlog. Its exact-head CI is still running; no verification claim yet.
