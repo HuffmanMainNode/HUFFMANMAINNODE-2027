@@ -77,3 +77,12 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Exact-head run [#53086739793](https://github.com/HuffmanMainNode/Huffman-Protocol/actions/runs/53086739793) passed all eight jobs.
 - Registered Huffman Protocol in the project index and public portfolio overview.
 - Existing v0.1.0 prerelease remains a single ZIP asset and is not promoted by this CI update.
+
+
+## 2026-12-31 — OIX cross-platform validation
+
+- Expanded Open Intelligence Exchange CI to Linux and Windows across Python 3.11–3.13.
+- Fixed a Windows SQLite file-handle lifecycle issue in the discovery store and added a connection-closure regression test.
+- Fixed Ruff import ordering after the first regression run caught it.
+- Exact-head run [#53086388871](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53086388871) passed all six jobs.
+- Public portfolio index and README now record OIX's actual scope: experimental transport and multi-node harness remain loopback-scoped, with no WAN federation or automatic trust claim.
