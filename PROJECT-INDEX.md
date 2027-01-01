@@ -68,6 +68,15 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
 - **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
 
+### 7. HUFFMAN DEFENSIVE INTELLIGENCE (HDI)
+- **Repository:** https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence
+- **Category:** Local evidence integration / defensive intelligence
+- **Purpose:** Normalize and validate evidence from independent project adapters and persist it through auditable local journals.
+- **Known implementation:** Versioned event envelopes, source adapters, JSONL and SQLite journals, transactional outbox/leases, OIX authenticated ingress, and Open-Swarm import paths. Adapters do not independently fetch upstream data; OIX signature verification and trust-store boundaries remain explicit.
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence/actions/runs/53085502108
+- **Status:** IN DEVELOPMENT
+- **Not yet claimed:** WAN transport, distributed consensus, production PKI, automatic peer trust, or an independent security audit.
+
 ### 8. OPEN INTELLIGENCE EXCHANGE (OIX)
 - **Repository:** https://github.com/HuffmanMainNode/Open-Intelligence-Exchange
 - **Category:** Agent identity / signed messaging / evidence exchange protocol
@@ -86,15 +95,6 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Reproducible-build evidence:** Independent builds and verification passed on the same exact head: https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888677
 - **Status:** IN DEVELOPMENT — mainline capabilities are not yet a published versioned release.
 - **Limitations:** Secret detection is heuristic; encryption buffers files up to 64 MiB; Windows private-key ACL enforcement is not implemented; file/path race hardening and independent security review remain open.
-
-### 7. HUFFMAN DEFENSIVE INTELLIGENCE (HDI)
-- **Repository:** https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence
-- **Category:** Local evidence integration / defensive intelligence
-- **Purpose:** Normalize and validate evidence from independent project adapters and persist it through auditable local journals.
-- **Known implementation:** Versioned event envelopes, source adapters, JSONL and SQLite journals, transactional outbox/leases, OIX authenticated ingress, and Open-Swarm import paths. Adapters do not independently fetch upstream data; OIX signature verification and trust-store boundaries remain explicit.
-- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence/actions/runs/53085502108
-- **Status:** IN DEVELOPMENT
-- **Not yet claimed:** WAN transport, distributed consensus, production PKI, automatic peer trust, or an independent security audit.
 
 ### 10. HUFFMAN PROTOCOL
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Protocol
