@@ -20,7 +20,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Research tooling / developer infrastructure
 - **Purpose:** Provide a reusable, Linux-first workflow for investigating documented capabilities and independently implementing, testing, benchmarking, and releasing legitimate open alternatives.
 - **Known implementation:** Python package and CLI scaffold with dossier creation and structural validation commands.
-- **Evidence:** Initial GitHub Actions run completed successfully across Python 3.11, 3.12, and 3.13: https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53041729284
+- **Evidence:** Linux + Windows matrix passed all six jobs across Python 3.11–3.13: https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53074872251
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** A completed target capability reconstruction, production readiness, or equivalence to any proprietary product.
 - **Next milestone:** Select and document a first concrete capability target with evidence, licensing review, a capability contract, and acceptance criteria.
@@ -38,7 +38,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Research tooling / evidence-driven capability investigation
 - **Purpose:** Linux-first research workflow for identifying technology targets, studying public knowledge, mapping capabilities, and validating independent implementations.
 - **Known implementation:** Python package and CLI with registry validation and automated tests.
-- **Latest CI evidence:** https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53063090335 — latest observed run completed successfully.
+- **Latest CI evidence:** Linux + Windows Python 3.10–3.12 matrix passed: https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53063090335
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** A complete reverse-engineering suite or production-ready universal analysis platform.
 
@@ -47,7 +47,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Target registry / research operations
 - **Purpose:** Structured records for authorized reverse-engineering targets, evidence, scope, and research status.
 - **Known implementation:** Local JSON registry validator and CLI with unit tests.
-- **Latest CI evidence:** https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53048660372 — initial CI run completed successfully.
+- **Latest CI evidence:** Linux + Windows matrix passed all six jobs across Python 3.11–3.13: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53074876498
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** Automated collection, target scanning, source authenticity verification, or a multi-user service.
 
@@ -64,7 +64,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Reverse-engineering workbench / binary analysis
 - **Purpose:** Local-first, evidence-driven analysis workbench for authorized software, binary, firmware, protocol, and technical-artifact research.
 - **Known implementation:** Public pre-alpha design documentation and the Evidence-Guided Iterative Reconstruction (EGIR) research specification are in open PR #1.
-- **Validation:** Documentation workflow run #4 passed: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53072503937
+- **Validation:** Linux + Windows documentation checks passed both jobs: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53074884261
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
 - **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
 
