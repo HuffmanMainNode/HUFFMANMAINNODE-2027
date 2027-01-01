@@ -68,3 +68,12 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Linked the inventory from the public README and project index.
 - The inventory explicitly separates public repositories from operational readiness, distinguishes local prototypes from distributed systems, and flags fork-labelled/imported projects for separate provenance and license review.
 - Repositories not yet source-audited remain explicitly listed as pending; this is not represented as a completed account-wide code audit.
+
+
+## 2026-12-31 — Huffman Protocol cross-platform verification
+
+- Expanded Huffman Protocol CI to Linux and Windows across Python 3.11–3.13, including the optional A2A adapter job on both operating systems.
+- Fixed Windows line-ending conversion of a byte-addressed evidence fixture by marking that artifact `-text` in `.gitattributes`; the verifier remains byte-exact.
+- Exact-head run [#53086739793](https://github.com/HuffmanMainNode/Huffman-Protocol/actions/runs/53086739793) passed all eight jobs.
+- Registered Huffman Protocol in the project index and public portfolio overview.
+- Existing v0.1.0 prerelease remains a single ZIP asset and is not promoted by this CI update.
