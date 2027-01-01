@@ -73,12 +73,13 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence
 - **Category:** Reverse-engineering workbench / binary analysis
 - **Purpose:** Local-first, evidence-driven analysis workbench for authorized software, binary, firmware, protocol, and technical-artifact research.
-- **Current public review:** [PR #4](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/pull/4) transfers the Apache-2.0 Rust/Python artifact-intake implementation from the private engineering workspace into the public repository.
-- **Implemented in review branch:** bounded read-only artifact intake, streaming SHA-256, ELF32/ELF64 metadata, PE32/PE32+ metadata, Python CLI and versioned JSON manifests; tests, SBOM and third-party license collection.
-- **License:** Apache-2.0 is present in the PR branch; merge is pending. The current default branch still needs the PR merged before this license decision becomes effective on main.
-- **Validation:** source-workspace exact code head passed Linux, Windows and supply-chain checks in run #53084966972. Public PR checks are pending on exact head; do not conflate the two.
-- **Status:** PRE-ALPHA — artifact-intake foundation under review, not a complete reverse-engineering engine.
-- **Not yet claimed:** disassembly, decompilation, CFG, dynamic analysis, sandboxing, universal format coverage, Ghidra/IDA equivalence, or benchmark superiority.
+- **Public implementation:** Alpha artifact-intake implementation merged in PR #4, merge commit `9d1b434e7da3308b321266643e020202caf6b936`.
+- **Implemented:** bounded read-only artifact intake, streaming SHA-256, ELF32/ELF64 metadata, PE32/PE32+ metadata, Python CLI and versioned JSON manifests; tests, SBOM and third-party license collection.
+- **License:** Apache-2.0 on public main; third-party dependencies retain their own licenses and notices.
+- **Validation:** PR CI run #53106678375 passed Linux, Windows and supply-chain jobs. Post-merge CI run #53106990676 passed the same matrix. Latest CI package/reproducibility run #53107719311 is in progress at the time of this index update.
+- **Status:** PRE-ALPHA — public artifact-intake foundation, not a complete reverse-engineering engine. No versioned release is published.
+- **Next engineering gate:** Capstone selected for a feature-gated instruction-decoder spike; not yet integrated. See [decoder evaluation](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/blob/main/docs/DECODER-ENGINE-EVALUATION.md).
+- **Not yet claimed:** disassembly, function recovery, xrefs, CFG, decompilation, dynamic analysis, sandboxing, universal format coverage, Ghidra/IDA equivalence, or benchmark superiority.
 - **Research target:** [T-0002 accessible multi-engine binary analysis workbench](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/blob/main/docs/T-0002-BINARY-ANALYSIS-WORKBENCH.md).
 
 ### 7. HUFFMAN DEFENSIVE INTELLIGENCE (HDI)
