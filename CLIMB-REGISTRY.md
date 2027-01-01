@@ -52,3 +52,9 @@ Engineering claims require exact commits, reproducible checks, dependency/licens
 ## Upgrade record
 
 Every promotion records the previous baseline, target baseline, affected repositories, change class, exact commits, test evidence, migration/rollback, known risks and owner approval. Published tags and artifacts are immutable.
+
+
+## Adjacent independent initiatives
+
+- [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) is a separate open-source movement. Generation 01 remains 8 preliminary candidates, 0 admitted builds and 5 unassigned slots; [issue #1](https://github.com/HuffmanMainNode/GateSmashers/issues/1) tracks evidence-backed reconciliation. Do not count repositories as admitted builds without explicit review.
+- [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) is a separate initiative. [Issue #1](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative/issues/1) tracks plan and portfolio synchronization. Token and financial status are unverified unless independently evidenced.
