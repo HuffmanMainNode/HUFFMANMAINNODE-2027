@@ -77,3 +77,8 @@ Material project decisions, releases, validation outcomes, and corrections shoul
 **One creator. Multiple projects. One public record of progress.**
 
 **Build Outside the Gate.**
+
+
+## Public engineering headquarters
+
+See the [Public Engineering Base Camp](PUBLIC-ENGINEERING-BASE-CAMP.md) for the open development-team mission, public repository navigation, verified implementation status, and the distinction between public materials and the private operational Base Camp.
