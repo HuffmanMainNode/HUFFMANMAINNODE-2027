@@ -60,3 +60,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Exact-head test matrix passed all six jobs on HCO commit `f8796fe4355e8f1d7bd59e95eb72569a14b87c69`: [run #53085888709](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888709).
 - Independent reproducible builds and verification passed on the same head: [run #53085888677](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888677).
 - HCO remains IN DEVELOPMENT and has no published versioned GitHub release. Passing CI and reproducible packaging do not constitute an independent security audit.
+
+
+## 2026-12-31 — Public repository inventory and audit coverage
+
+- Added [PORTFOLIO-INVENTORY.md](PORTFOLIO-INVENTORY.md), recording the public repository snapshot and distinguishing code-audited, partially audited, inventory-only, documentation-only, and release-blocked projects.
+- Linked the inventory from the public README and project index.
+- The inventory explicitly separates public repositories from operational readiness, distinguishes local prototypes from distributed systems, and flags fork-labelled/imported projects for separate provenance and license review.
+- Repositories not yet source-audited remain explicitly listed as pending; this is not represented as a completed account-wide code audit.
