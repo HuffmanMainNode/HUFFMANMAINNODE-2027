@@ -1,0 +1,61 @@
+# Public Engineering Base Camp
+
+**HuffmanMainNode | Public project navigation and verified status**
+
+This repository is the public-facing engineering portfolio and navigation hub. The operational REVERSE-ENGINEERING-BASE-CAMP repository is private; this page does not expose its internal plans, credentials, or research records.
+
+## Public entry points
+
+- [HuffmanMainNode portfolio](https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027)
+- [Reverse Engineer Everything campaign](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING)
+- [Open Distributed Agent Fabric](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC)
+- [Open Development Team Operating System](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC/blob/main/docs/OPEN-DEVELOPMENT-TEAM-OPERATING-SYSTEM.md)
+- [Team Runtime Integration Baseline](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC/blob/main/docs/TEAM-RUNTIME-INTEGRATION-BASELINE.md)
+- [ZERG Coding Master](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER)
+- [ZERG Hive Core](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE)
+- [ZERG Task Contracts](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS)
+- [ZERG Resource Governor](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR)
+- [ZERG Observatory](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY)
+
+## Open development team objective
+
+Build a self-hostable, open-source engineering organization where human contributors and explicitly identified agents can work as coordinated specialist teams. The intended work cells include architecture, product intake, core engineering, DevOps/platform, security, cryptography, QA, independent review, documentation, community, release/supply chain, and reliability/worker care.
+
+The system is intended to provide:
+- fair capability-aware task assignment and transparent utilization;
+- explicit concurrency, resource budgets, cooldown, maintenance, and quarantine;
+- durable task contracts, handoffs, and evidence-linked completion;
+- independent review and reproducible release gates;
+- Linux-first workflows and Windows support;
+- approval-gated Discord and Telegram operations and human-approved X publishing;
+- provider independence and replaceable/local adapters.
+
+## Verified implementation snapshot
+
+ZERG-HIVE-CORE main commit `17c319f564198b6c6f0b2ffa300c967483a42d96` passed its exact-head Linux/Windows Python 3.11–3.13 workflow: [run #53087674813](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087674813).
+
+Hive currently provides a local SQLite scheduler, role/adapter and required-capability matching, per-worker/global concurrency limits, queue aging, worker lifecycle states including COOLDOWN and MAINTENANCE, roster capacity/heartbeat reporting, lease lifecycle, cancellation/recovery, and signed receipt acceptance.
+
+These features do not establish a complete enterprise dev team. Worker skill declarations are not verified competence. Cooldown and quarantine are operator-controlled. There is no complete worker execution adapter, OS sandbox, tamper-evident Observatory integration, secure social adapter, or multi-host scheduler yet.
+
+## Current status labels
+
+- **IMPLEMENTED + CI VERIFIED:** ZERG-HIVE-CORE local scheduler baseline, at the exact commit and run linked above.
+- **ARCHITECTURE PUBLISHED:** ODAF open development-team operating model and runtime integration baseline.
+- **NOT YET IMPLEMENTED:** unified identity/trust registry, evidence-backed capability registry, adaptive fair scheduler, automated reliability cell, end-to-end worker execution, complete social gateways, and multi-host fabric.
+- **LICENSE REVIEW REQUIRED:** ODAF and ZERG-CODING-MASTER currently do not declare an OSI-approved license. Public visibility alone does not grant reuse rights.
+
+## Engineering rules
+
+1. Never present an agent as a human.
+2. Never fabricate staff, contributions, credentials, test results, or completion evidence.
+3. Never mark a task complete without its required acceptance evidence.
+4. Never grant a worker more permissions or resources than its task requires.
+5. Never let a social-platform message directly execute code or publish a release.
+6. Never claim sandboxing, federation, or security enforcement unless the exact platform tests prove it.
+7. Linux and Windows CI only; do not add macOS runners.
+8. Keep the public status synchronized with actual main-branch commits and exact CI evidence.
+
+## Private operations
+
+The private [REVERSE-ENGINEERING-BASE-CAMP](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-BASE-CAMP) is the internal continuity and operations headquarters. Its contents are not public. Public architecture, code, release assets, and contribution instructions belong in their respective public repositories.
