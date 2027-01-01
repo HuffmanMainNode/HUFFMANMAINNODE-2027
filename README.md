@@ -31,7 +31,7 @@ This is not a repository-count contest. A project is not complete because its di
 | [Huffman Defensive Intelligence](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence) | Local evidence adapters and durable journal primitives. | Linux/Windows Python 3.11–3.13 matrix passed; local integration only, no WAN transport or distributed consensus. |
 | [Huffman Cyber Observatory](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory) | Local-first defensive security, cryptography, and SBOM intelligence. | Linux/Windows Python 3.11–3.13 matrix and reproducible build verification passed; no versioned release published. |
 
-The [project index](PROJECT-INDEX.md) is the authoritative directory. Status is evidence-based and may change as projects are validated.
+The [project index](PROJECT-INDEX.md) is the authoritative directory. The [public repository inventory](PORTFOLIO-INVENTORY.md) records the broader account snapshot and audit coverage, including projects whose detailed review is still pending. Status is evidence-based and may change as projects are validated.
 
 ## Engineering before announcement
 
