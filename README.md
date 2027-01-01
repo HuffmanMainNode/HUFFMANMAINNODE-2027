@@ -28,6 +28,7 @@ This is not a repository-count contest. A project is not complete because its di
 | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Structured target and evidence registry. | Local validator with descriptor-based bounded reads, final-component no-follow open where supported, regular-file and modification checks, and duplicate-key rejection; Linux/Windows Python 3.11–3.13 matrix passed. |
 | [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture for independently operated agent nodes. | Documentation only; no runtime released. |
 | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Local-first reverse-engineering and binary-analysis workbench. | Pre-alpha design in open PR; no analysis engine released. |
+| [Huffman Defensive Intelligence](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence) | Local evidence adapters and durable journal primitives. | Linux/Windows Python 3.11–3.13 matrix passed; local integration only, no WAN transport or distributed consensus. |
 
 The [project index](PROJECT-INDEX.md) is the authoritative directory. Status is evidence-based and may change as projects are validated.
 
