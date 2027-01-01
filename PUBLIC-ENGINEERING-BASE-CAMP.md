@@ -55,13 +55,19 @@ The latest exact-head CI run #53090109805 is still in progress. Do not treat thi
 
 [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) now publishes a capability-evidence schema and anti-fabrication lifecycle rules. It distinguishes claimed, observed, independently verified, disputed, expired, and revoked evidence. The schema fixture and seven tests passed all six Linux/Windows Python 3.11–3.13 jobs: [run #53088694634](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53088694634). This is a validated schema contract, not a deployed evidence store or cryptographic reviewer identity service.
 
+
+
+## Open-source licensing gate
+
+A repository being public does not make it open source. A current root-file check found no LICENSE in ODAF, ZERG-HIVE-CORE, ZERG-SAFE-WORKSPACES, ZERG-WORKER-KIT, ZERG-TASK-CONTRACTS, or ZERG-RESOURCE-GOVERNOR. OIX has an MIT license. Until a license is selected and committed, the no-license repositories remain publicly visible but are not cleared for reuse, redistribution, or modification. Existing upstream forks must retain their original license obligations; do not apply a blanket license over third-party code.
+
 ## Current status labels
 
 - **IMPLEMENTED + CI VERIFIED:** ZERG-HIVE-CORE local scheduler baseline; ZERG-SAFE-WORKSPACES mocked Docker policy and cleanup regression tests, at the exact commits and runs linked above.
 - **ARCHITECTURE PUBLISHED:** ODAF open development-team operating model and runtime integration baseline.
 - **IN PROGRESS / CI PENDING:** OIX community normalizer, webhook verification helpers, and local review inbox.
 - **NOT YET IMPLEMENTED:** unified cryptographic human/agent/service identity and trust registry, evidence-backed capability registry, adaptive fair scheduler, automated reliability cell, end-to-end Hive-to-Safe-Workspaces worker execution, live social gateways, and multi-host fabric.
-- **LICENSE REVIEW REQUIRED:** ODAF and ZERG-CODING-MASTER currently do not declare an OSI-approved license. Public visibility alone does not grant reuse rights.
+- **LICENSE REVIEW REQUIRED:** ODAF, ZERG-HIVE-CORE, ZERG-SAFE-WORKSPACES, ZERG-WORKER-KIT, ZERG-TASK-CONTRACTS, and ZERG-RESOURCE-GOVERNOR currently have no root LICENSE file; ZERG-CODING-MASTER also has no OSI-approved license. Open-Intelligence-Exchange currently declares MIT. Public visibility alone does not grant reuse rights. Do not describe the no-license repositories as open-source redistribution-ready until the owner selects and commits an OSI-approved license and reviews third-party notices.
 
 ## Engineering rules
 
