@@ -108,7 +108,17 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Release note:** v0.1.0 exists as a prerelease with one ZIP asset; inspect the asset's contents and installability before promotion.
 - **Not yet claimed:** A security certification, trust authority, universal protocol standard, or production interoperability guarantee.
 
-### 11. ZERG execution foundations
+### 11. HUFFMAN LINUX BASE CAMP
+- **Repository:** https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP
+- **Category:** Linux workstation / developer infrastructure / agent engineering
+- **Purpose:** Independent local-first Linux terminal base for open-source development, DevOps, defensive security, passive OSINT, authorized reverse engineering, and user-composed agent teams.
+- **Known implementation:** Ubuntu/Debian apt installer with five profiles; curated tool, package and public-ecosystem manifests; Rusty Rust CLI for generating and inspecting agent identities, swarm composition plans and scoped task contracts; CLI integration tests and local install verification.
+- **Latest CI evidence:** Rust formatting, unit tests, agent/swarm/task CLI flows, local package installation, installer syntax/profile tests, and JSON manifests passed: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53091455912
+- **Status:** IN DEVELOPMENT — functional installer and configuration CLI exist; live AI execution, sandboxed workers, strict TOML validation, model adapters and inter-agent communication are not yet implemented.
+- **Security boundary:** No telemetry, default listener, remote shell, automatic swarm join, or root-running agents. Public projects are reference-only until individually reviewed.
+- **Not yet claimed:** Complete hardened distribution, operational AI swarm, signed release, independent security audit, or certification.
+
+### 12. ZERG execution foundations
 
 The following repositories are reusable infrastructure components. Their current local capabilities are real, but they are not yet a federated distributed swarm. The CI links below refer to the latest recorded full Linux/Windows matrix runs for the listed commits.
 
