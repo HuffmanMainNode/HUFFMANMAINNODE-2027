@@ -76,3 +76,8 @@ This roadmap is intentionally revised as actual work and evidence accumulate.
 ### Target registry descriptor hardening
 
 REVERSE-ENGINEERING-TARGETS commit `83debe01dc6957d7834c8e268f71d216944f31e8` passed exact-head run [#53084911647](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647), all six Linux/Windows Python 3.11–3.13 jobs. The loader now uses descriptor-based bounded reads, final-component no-follow opening where supported, regular-file checks, and modification metadata checks. These controls reduce risk but do not establish complete protection against all parent-path or filesystem races.
+
+
+### HCO cross-platform and reproducible-build checkpoint
+
+HUFFMAN CYBER OBSERVATORY commit `f8796fe4355e8f1d7bd59e95eb72569a14b87c69` passed all six Linux/Windows Python 3.11–3.13 CI jobs, including clean wheel, source distribution, and pinned Git installation smoke tests: [run #53085888709](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888709). Two independent artifact builds and verification also passed: [run #53085888677](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888677). HCO remains IN DEVELOPMENT; no versioned public release exists, and independent security review remains open.
