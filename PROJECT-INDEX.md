@@ -121,10 +121,9 @@ The following repositories are reusable infrastructure components. Their current
 
 #### ZERG-HIVE-CORE
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-HIVE-CORE
-- **Known implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, CLI and tests. New work adds required-capability matching for Task Contract 0.2.0 and hourly queue aging to reduce starvation of long-waiting lower-priority tasks.
-- **Evidence:** Earlier Linux/Windows Python 3.11–3.13 matrix passed: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53082734018. Capability and fairness changes are committed; latest exact-head Linux/Windows CI is pending at run #53087373595.
+- **Known implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, CLI and tests. New work adds required-capability matching for Task Contract 0.2.0 and hourly queue aging to reduce starvation of long-waiting lower-priority tasks. Both changes passed the six-job Linux/Windows Python 3.11–3.13 matrix: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087479931.
 - **Status:** IN DEVELOPMENT
-- **Limit:** Capability matching relies on operator-provided worker declarations; no proof of competence, agent wellness, peer-to-peer transport, or federation.
+- **Limit:** Capability matching relies on operator-provided worker declarations; no proof of competence, agent wellness, peer-to-peer transport, or federation. Worker cooldown/maintenance/quarantine lifecycle and roster utilization are additional in-progress changes pending exact-head CI.
 
 #### ZERG-RESOURCE-GOVERNOR
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR
