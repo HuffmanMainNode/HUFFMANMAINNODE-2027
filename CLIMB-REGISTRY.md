@@ -68,3 +68,11 @@ Every promotion records the previous baseline, target baseline, affected reposit
 - **OPS-0001:** Private Base Camp has a dedicated AI submission inbox and template. No external AI identity has been granted access; permission provisioning remains an explicit owner decision in private Base Camp issue #9.
 - **GOV-0001:** Six ZERG/agent-fabric repositories declare MIT at root, but source provenance, author intent and third-party dependency/NOTICE review remain open. License-file presence is not redistribution clearance.
 - **CLIMB-0001:** The named pathway/adjacent-repository PR sweep found no open PRs except private Base Camp PR #1 and HRI PR #7. This is not the full account-wide repository or PR audit.
+
+
+## REL-0001 verification update — 2027-01-01
+
+- HRI [PR #7](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/pull/7) merged at `73422848cfbcf6546e0ec8e5c9708d008df56e13`. Exact-head Linux/Windows, supply-chain and wheel-reproducibility checks passed; release-package workflow built both platforms and skipped tag-only jobs on PR validation.
+- Post-merge main run [#53203702477](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203702477) passed Linux/Windows, supply-chain and wheel-reproducibility. Source/docs bundle [#53203702421](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203702421) passed.
+- HRI [PR #8](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/pull/8) merged documentation clarifying tag-only provenance attestation.
+- REL-0001 remains open for clean-host install, independent asset/checksum/SBOM/license inspection, first owner-approved tag-triggered attestation verification and explicit release approval. No tag or release exists.
