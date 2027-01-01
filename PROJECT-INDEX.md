@@ -55,8 +55,9 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC
 - **Category:** Distributed systems / agent infrastructure
 - **Purpose:** Architecture for independently operated nodes and policy-controlled distributed task execution.
-- **Known implementation:** Public architecture, protocol, threat-model, post-quantum strategy, roadmap, and ecosystem review documentation.
-- **Status:** IN DEVELOPMENT — documentation and architecture only; no operational runtime or node-to-node execution is released.
+- **Known implementation:** Public architecture, protocol, threat-model, post-quantum strategy, roadmap, and ecosystem review documentation. Added an enterprise open-development-team operating model covering specialist work cells, human/agent identity boundaries, fair workload allocation, cooldown/maintenance, independent review, DevOps evidence gates, and approval-gated Discord, Telegram, and X adapters.
+- **Status:** IN DEVELOPMENT — architecture and documentation only; no operational runtime, team scheduler, social adapters, or node-to-node execution is released. The repository also has no selected OSI-approved license yet, so it is not currently license-cleared for open-source redistribution.
+- **Next milestone:** Consolidate the existing ZERG contracts, Hive scheduler, Resource Governor, Observatory, OIX, and Open-Swarm interfaces; select and add an OSI-approved license; then implement a tested roster and fair scheduler without creating a duplicate orchestration stack.
 - **Not yet claimed:** A functioning decentralized swarm, production security, or post-quantum implementation.
 
 ### 6. HUFFMAN REVERSE INTELLIGENCE (HRI)
