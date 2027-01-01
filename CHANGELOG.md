@@ -24,3 +24,14 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Expanded HRI documentation checks to Linux and Windows; both jobs passed on the public documentation branch.
 - Confirmed OPEN-RESEARCH-GRID already runs Linux and Windows across Python 3.10–3.12; its latest observed matrix passed.
 - These checks validate only the code and documentation paths exercised by those workflows; no completed capability reconstruction or HRI analysis engine is claimed.
+
+
+## 2026-12-31 — Registry hardening and evidence refresh
+
+- Updated the public project index with current OPEN-RESEARCH-GRID and REVERSE-ENGINEERING-TARGETS implementation boundaries and exact Linux/Windows CI evidence.
+- Updated ZERG Task Contracts, Hive Core, and Resource Governor evidence links to the newer six-job Linux/Windows Python 3.11–3.13 matrix runs.
+- OPEN-RESEARCH-GRID added bounded JSON reads, duplicate-key rejection, final-component no-follow opening where supported, record modification checks, and stricter HTTP(S) URL validation; run #53084336662 passed all six Linux/Windows Python 3.10–3.12 jobs.
+- REVERSE-ENGINEERING-TARGETS added duplicate-key rejection and bounded JSON reads; run #53084292196 passed all six Linux/Windows Python 3.11–3.13 jobs.
+- Refreshed the public campaign README and target register to match those verified changes.
+- HRI private PE32/PE32+ metadata work remains under development and has not been promoted to public capability status or release claims. The public HRI repository remains a pre-alpha design/documentation project until a public implementation is independently published and verified.
+- No new versioned releases were published by this update.
