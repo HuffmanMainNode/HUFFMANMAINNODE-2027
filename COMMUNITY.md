@@ -34,3 +34,23 @@ No one is expected to endorse every project or every campaign decision. Independ
 - Public campaign roadmap: https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING
 
 Project-specific discussion and contribution instructions belong in each project's own repository. Do not assume an unofficial community page is controlled by this initiative.
+
+
+## Open development-team work cells
+
+The initiative is building toward an open, self-hostable development organization described in [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC). The work-cell model includes:
+
+- Architecture and technical leadership.
+- Product intake and issue triage.
+- Core software engineering.
+- Linux-first DevOps and platform engineering.
+- Security and cryptographic engineering.
+- QA, reliability, and independent code review.
+- Documentation and developer experience.
+- Community operations and communications.
+- Release engineering and software supply-chain assurance.
+- Worker diagnostics, recovery, and agent-care operations.
+
+These are contribution areas, not claims that every role is currently staffed or that an autonomous team is already running. People and agents must be clearly identified as such. Agents may not impersonate human contributors, fabricate credentials, or self-approve protected changes. Work is accepted on the basis of reproducible evidence and independent review.
+
+Contributors can participate in a single work cell, review another cell's output, or help connect interfaces between projects. The goal is to publish the tools, workflows, and engineering infrastructure so independent teams can operate without buying access to a proprietary agent marketplace or paying a gatekeeper for developer tooling.
