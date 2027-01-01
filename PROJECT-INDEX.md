@@ -133,11 +133,19 @@ The following repositories are reusable infrastructure components. Their current
 - **Status:** IN DEVELOPMENT
 - **Limit:** Windows hard CPU/memory Job Object enforcement, filesystem isolation, and network egress isolation are not implemented.
 
+#### ZERG-SAFE-WORKSPACES
+- **Repository:** https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES
+- **Known implementation:** Clean Git clone, contract-scoped filtered source view, Docker execution policy with network disabled, read-only root filesystem, non-root digest-pinned image, dropped capabilities, no-new-privileges, PID/CPU/memory limits, scoped read-write mounts, patch export, and scope/symlink audit.
+- **Evidence:** Linux/Windows Python 3.11–3.13 unit matrix passed: https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089369674
+- **Status:** IN DEVELOPMENT
+- **Limit:** Hosted CI mocks Docker; no live daemon or adversarial escape testing. No native Windows AppContainer or Linux Landlock/bubblewrap backend. Resource Governor supplies host supervision; platform enforcement limits remain as documented.
+
 #### ZERG-AGENT-CONTINUITY-CENTER and ZERG-WORKER-KIT
 - **Repositories:** https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER and https://github.com/HuffmanMainNode/ZERG-WORKER-KIT
-- **Known implementation:** Continuity schemas/examples and declarative worker skill manifests/examples.
-- **Status:** DOCUMENTATION / SCHEMA FOUNDATION
-- **Limit:** No executable continuity service or worker runtime was present in the inspected trees.
+- **Known implementation:** ZERG-AGENT-CONTINUITY-CENTER contains continuity schemas/examples. ZERG-WORKER-KIT contains declarative skill manifests plus capability-evidence schema states CLAIMED, OBSERVED, VERIFIED, DISPUTED, EXPIRED, and REVOKED; VERIFIED evidence requires independent reviewer and artifact references.
+- **Evidence:** Worker capability-evidence schema validation passed seven Linux/Windows Python 3.11–3.13 tests: https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53088694634
+- **Status:** SCHEMA FOUNDATION
+- **Limit:** No executable continuity service, capability-evidence store, cryptographic reviewer identity, reviewer authorization service, or Hive scheduling integration.
 
 ## Registration rule
 
