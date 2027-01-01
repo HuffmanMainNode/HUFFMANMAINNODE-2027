@@ -34,7 +34,7 @@
 
 ## Remaining release gates
 
-- GOV-0001 — owner-approved licenses and third-party notices across repositories intended for redistribution.
+- GOV-0001 — MIT LICENSE files are present in six ZERG repositories; verify owner intent, source provenance, dependency compatibility and third-party notices before redistribution.
 - REL-0001 — HRI bounded PRE-ALPHA release checklist, clean install/rollback and signed provenance.
 - CLIMB-0001 — full active-repository inventory and paginated account-wide open-PR audit.
 - Review all target registry and adjacent initiative records before any promotion to 01.01B.
