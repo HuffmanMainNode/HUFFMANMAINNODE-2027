@@ -37,8 +37,8 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID
 - **Category:** Research tooling / evidence-driven capability investigation
 - **Purpose:** Linux-first research workflow for identifying technology targets, studying public knowledge, mapping capabilities, and validating independent implementations.
-- **Known implementation:** Python package and CLI with registry validation and automated tests.
-- **Latest CI evidence:** Linux + Windows Python 3.10–3.12 matrix passed: https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53075592704
+- **Known implementation:** Python package and CLI with bounded (1 MiB) JSON record reads, duplicate-key rejection, final-component no-follow open where supported, regular-file and modification checks, strict HTTP(S) URL parsing, and automated tests.
+- **Latest CI evidence:** Linux + Windows Python 3.10–3.12 matrix passed: https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53084336662
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** A complete reverse-engineering suite or production-ready universal analysis platform.
 
@@ -46,8 +46,8 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS
 - **Category:** Target registry / research operations
 - **Purpose:** Structured records for authorized reverse-engineering targets, evidence, scope, and research status.
-- **Known implementation:** Local JSON registry validator and CLI with unit tests.
-- **Latest CI evidence:** Linux + Windows matrix passed all six jobs across Python 3.11–3.13: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53075600731
+- **Known implementation:** Local JSON registry validator and CLI with duplicate-key rejection, bounded reads (1 MiB + 1 byte), symlink refusal, and unit tests.
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs on the bounded-input hardening commit: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084292196
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** Automated collection, target scanning, source authenticity verification, or a multi-user service.
 
@@ -70,26 +70,26 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 
 ### 7. ZERG execution foundations
 
-The following repositories are reusable infrastructure components. Their current local capabilities are real, but they are not yet a federated distributed swarm.
+The following repositories are reusable infrastructure components. Their current local capabilities are real, but they are not yet a federated distributed swarm. The CI links below refer to the latest recorded full Linux/Windows matrix runs for the listed commits.
 
 #### ZERG-TASK-CONTRACTS
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS
 - **Known implementation:** Versioned JSON Schema validation for task contracts and verification receipts; deterministic write-path conflict analysis; CLI and tests.
-- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53075893393
+- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53082729954
 - **Status:** IN DEVELOPMENT
 - **Limit:** Contract validation and conflict analysis do not themselves enforce sandbox, filesystem, or network isolation.
 
 #### ZERG-HIVE-CORE
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-HIVE-CORE
 - **Known implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, CLI and tests.
-- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53075898258
+- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53082734018
 - **Status:** IN DEVELOPMENT
 - **Limit:** Local scheduler only; no peer-to-peer transport or federation.
 
 #### ZERG-RESOURCE-GOVERNOR
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR
 - **Known implementation:** Local process supervision, wall-clock timeout, POSIX CPU/address-space limits, minimal environment allowlist, output digests, CLI and tests.
-- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/actions/runs/53076008106
+- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/actions/runs/53082738476
 - **Status:** IN DEVELOPMENT
 - **Limit:** Windows hard CPU/memory Job Object enforcement, filesystem isolation, and network egress isolation are not implemented.
 
