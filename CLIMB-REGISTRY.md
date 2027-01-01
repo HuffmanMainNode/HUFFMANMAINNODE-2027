@@ -36,7 +36,7 @@ IDs are permanent; states change only with recorded evidence.
 | ID | Workstream | State | Public evidence |
 |---|---|---|---|
 | CLIMB-0001 | Establish 01.01A baseline | IN PROGRESS | This registry and the public portfolio index |
-| SEC-0001 | Base Camp bootstrap and Rusty Linux/Windows artifacts | MERGED — POST-MERGE CI PENDING | [PR #2](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/pull/2) merged after exact-head Linux/Windows installer lifecycle and artifact checks passed |
+| SEC-0001 | Base Camp bootstrap and Rusty Linux/Windows artifacts | MERGED — MAIN CI PASSED | [PR #2](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/pull/2) merged after exact-head Linux/Windows installer lifecycle and artifact checks passed |
 | SEC-0002 | HCO immutable action pins and tag-only attestations | MERGED — VALIDATED | [PR #26](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/26) merged; Linux/Windows, OIX and reproducible-build checks passed |
 | INT-0001 | HCO build-system wheel update | MERGED — VALIDATED | [PR #27](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/27) merged; Linux/Windows, OIX and reproducible-build checks passed |
 | VAL-0001 | Community data-pack validation | IN PROGRESS | [OPEN-SOURCE-COMMUNITY issue #1](https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY/issues/1) |
