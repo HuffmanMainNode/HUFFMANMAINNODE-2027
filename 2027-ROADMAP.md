@@ -81,3 +81,8 @@ REVERSE-ENGINEERING-TARGETS commit `83debe01dc6957d7834c8e268f71d216944f31e8` pa
 ### HCO cross-platform and reproducible-build checkpoint
 
 HUFFMAN CYBER OBSERVATORY commit `f8796fe4355e8f1d7bd59e95eb72569a14b87c69` passed all six Linux/Windows Python 3.11–3.13 CI jobs, including clean wheel, source distribution, and pinned Git installation smoke tests: [run #53085888709](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888709). Two independent artifact builds and verification also passed: [run #53085888677](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888677). HCO remains IN DEVELOPMENT; no versioned public release exists, and independent security review remains open.
+
+
+### Huffman Protocol cross-platform checkpoint
+
+Huffman Protocol commit `fe54b0bcff735ebbb127c28c6802e4b7525918de` passed the expanded Linux/Windows Python 3.11–3.13 matrix and A2A adapter checks, all eight jobs: [run #53086739793](https://github.com/HuffmanMainNode/Huffman-Protocol/actions/runs/53086739793). The Windows fixture issue was corrected without weakening exact-byte evidence verification. The v0.1.0 prerelease still requires asset-content and installation review before promotion.
