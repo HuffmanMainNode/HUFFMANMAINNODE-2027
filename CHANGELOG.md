@@ -216,3 +216,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Open-Intelligence-Exchange has a root MIT LICENSE.
 - Public visibility is not a reuse license. The no-license repositories are not redistribution-ready until an OSI-approved license is selected, committed, and third-party notices are reviewed.
 - Upstream forks and third-party code must retain their own license obligations; no blanket relicensing.
+
+
+## 2027-01-01 — Public portfolio index reconciliation
+
+- Corrected the master README project table so the Reverse Engineering Targets registry is represented alongside the other current pathway projects.
+- Added explicit links to the earlier HuffmanMainNode Initiative and GateSmashers programs, preserving their separate purposes and status boundaries.
+- Linked the HRI pre-alpha workbench and clarified that the Project Index remains the authoritative directory for the wider portfolio.
+- This is a documentation synchronization update; it does not claim new runtime implementation or a completed account-wide repository audit.
