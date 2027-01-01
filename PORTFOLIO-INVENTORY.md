@@ -1,6 +1,6 @@
 # Public Repository Inventory
 
-Snapshot date: 2026-12-31  
+Snapshot date: 2027-01-01  
 Account: [HuffmanMainNode](https://github.com/HuffmanMainNode)
 
 This is the campaign-scoped inventory for the current HuffmanMainNode engineering, ZERG, OIF, research, defensive-security, and related project families. It is not a complete account-wide list of every legacy, unrelated, archived, forked, or independently governed repository. It is a navigation and audit-coverage register, **not** a claim that every listed repository has been fully audited, is original code, is operational, or is release-ready. Unrelated initiatives and cold-storage originals remain separate.
@@ -216,3 +216,9 @@ MIT root licenses have been committed to OPEN-RESEARCH-GRID, REVERSE-ENGINEERING
 Existing Apache-2.0, MIT and GPL-3.0 licenses were preserved. The OIF repositories declare Apache-2.0 in their LICENSE files and Python package metadata; the multi-agent guardrails, cryptographic readiness kit, agent gauntlet, mesh archivist, Base Camp and Huffman Protocol retain their existing Apache-2.0 terms. OpenWorkSpace is Apache-2.0; bit-chat-Jibberlink declares public-domain terms in LICENSE.md. Other audited Apache-2.0 and MIT projects retain their existing terms. Empty repositories have no release package or license requirement until original content is added.
 
 This establishes repository-level license declarations for these original projects, not a completed third-party provenance audit. Dependencies, copied code, examples, data, and upstream components must retain their original license obligations and notices. Forks must not be blanket-relicensed.
+
+## Community coordination
+
+| Repository | Snapshot assessment |
+|---|---|
+| [OPEN-SOURCE-COMMUNITY](https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY) | MIT-licensed public contributor-coordination foundation. README, onboarding, governance, project navigation, task/challenge/evidence intake, and reusable JSON Schema/template/example data pack are committed. Latest observed commit: 4f21acae22c17ed59d6c12887ad0a71109484677. No CI run or independent schema-validation result was observed for that commit; validate the complete data pack before marking it verified. It is a coordination repository, not an execution runtime. |
