@@ -39,7 +39,7 @@ IDs are permanent; states change only with recorded evidence.
 | SEC-0001 | Base Camp bootstrap and Rusty Linux/Windows artifacts | MERGED — MAIN CI PASSED | [PR #2](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/pull/2) merged after exact-head Linux/Windows installer lifecycle and artifact checks passed |
 | SEC-0002 | HCO immutable action pins and tag-only attestations | MERGED — MAIN CI PASSED | [PR #26](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/26) merged; Linux/Windows, OIX and reproducible-build checks passed |
 | INT-0001 | HCO build-system wheel update | MERGED — VALIDATED | [PR #27](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/27) merged; Linux/Windows, OIX and reproducible-build checks passed |
-| VAL-0001 | Community data-pack validation | IMPLEMENTED — LOCAL PASS, CI PENDING | [PR #2](https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY/pull/2) merged; local schema/registry validation passed; no Actions run returned yet |
+| VAL-0001 | Community data-pack validation | VALIDATED — MAIN CI PASSED | [PR #2](https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY/pull/2) merged; run #53201222920 passed Linux and Windows |
 | GOV-0001 | License and provenance review | IN PROGRESS | See each repository's LICENSE and third-party notices before reuse |
 | REL-0001 | HRI first release gate | BLOCKED | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) remains PRE-ALPHA; no permanent release is claimed |
 
