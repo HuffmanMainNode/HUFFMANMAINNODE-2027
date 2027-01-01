@@ -51,3 +51,12 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Expanded HDI CI to Linux and Windows across Python 3.11–3.13 with pinned GitHub Actions.
 - Exact-head run [#53085502108](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence/actions/runs/53085502108) passed all six jobs.
 - Public status remains IN DEVELOPMENT: HDI provides local evidence adapters and durable local journal primitives, not WAN transport, distributed consensus, or automatic peer trust.
+
+
+## 2026-12-31 — HCO cross-platform and reproducible-build verification
+
+- Expanded HCO CI to pinned Linux and Windows runners across Python 3.11–3.13, including tests, lint, Bandit, pip-audit, wheel/sdist build, and clean install smoke tests.
+- Fixed a Windows path-validation defect: POSIX-rooted manifest paths are now rejected consistently on Windows.
+- Exact-head test matrix passed all six jobs on HCO commit `f8796fe4355e8f1d7bd59e95eb72569a14b87c69`: [run #53085888709](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888709).
+- Independent reproducible builds and verification passed on the same head: [run #53085888677](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085888677).
+- HCO remains IN DEVELOPMENT and has no published versioned GitHub release. Passing CI and reproducible packaging do not constitute an independent security audit.
