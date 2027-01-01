@@ -151,3 +151,12 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Added a worker-heartbeat CLI command; Hive does not run a background heartbeat daemon.
 - Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087886455
 - Added a non-mutating doctor diagnostics report for worker health, task states, capacity, stale workers, expired tasks, and review backlog. Its exact-head CI is still running; no verification claim yet.
+
+
+### ZERG-HIVE-CORE team lifecycle, diagnostics, and identity — verified
+
+- Added explicit human, agent, and service principal types to worker registration and the public worker-registration schema. This is disclosure metadata, not authentication.
+- Added bounded timed cooldowns (1–86,400 seconds), manual cooldown, maintenance/quarantine/offline/draining/retired states, and auditable state transitions. Timed cooldown resumes eligibility on a subsequent claim attempt after expiry.
+- Added worker heartbeat timestamps, existing-database migration, HEALTHY/STALE/UNKNOWN liveness, worker roster capacity reporting, and the non-mutating doctor diagnostics report.
+- Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53088203429
+- The runtime remains a local SQLite scheduler. It does not authenticate distributed human identities, certify worker competence, or automatically infer wellness from workload.
