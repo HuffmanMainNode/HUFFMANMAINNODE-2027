@@ -68,7 +68,16 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
 - **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
 
-### 8. HUFFMAN CYBER OBSERVATORY (HCO)
+### 8. OPEN INTELLIGENCE EXCHANGE (OIX)
+- **Repository:** https://github.com/HuffmanMainNode/Open-Intelligence-Exchange
+- **Category:** Agent identity / signed messaging / evidence exchange protocol
+- **Purpose:** Local protocol primitives for independent agents and operators to exchange signed capability, task, result, and evidence messages with explicit trust and permission boundaries.
+- **Known implementation:** Ed25519 agent identity and signed cards/messages, restricted canonical JSON, optional X25519/HKDF/ChaCha20-Poly1305 envelopes, one-time prekeys, replay controls, SQLite peer-key/discovery stores, mutual-TLS transport, bounded peer exchange, and an independent two-process loopback demonstration.
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53086388871
+- **Status:** IN DEVELOPMENT — network transport and multi-node harness remain experimental and loopback-scoped.
+- **Not yet claimed:** WAN-ready federation, automatic peer trust, distributed consensus, hosted network service, or independent security certification.
+
+### 9. HUFFMAN CYBER OBSERVATORY (HCO)
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory
 - **Category:** Defensive security / cryptography / software supply-chain evidence
 - **Purpose:** Local-first tooling for defensive file integrity, secret-candidate review, authenticated encryption, Ed25519 signatures, SBOM inventory, and vulnerability intelligence.
@@ -87,7 +96,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** WAN transport, distributed consensus, production PKI, automatic peer trust, or an independent security audit.
 
-### 9. HUFFMAN PROTOCOL
+### 10. HUFFMAN PROTOCOL
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Protocol
 - **Category:** Protocol registry / conformance and evidence verification
 - **Purpose:** Machine-readable protocol manifests, local conformance vectors, evidence packages, and interoperability profiles.
@@ -97,7 +106,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Release note:** v0.1.0 exists as a prerelease with one ZIP asset; inspect the asset's contents and installability before promotion.
 - **Not yet claimed:** A security certification, trust authority, universal protocol standard, or production interoperability guarantee.
 
-### 10. ZERG execution foundations
+### 11. ZERG execution foundations
 
 The following repositories are reusable infrastructure components. Their current local capabilities are real, but they are not yet a federated distributed swarm. The CI links below refer to the latest recorded full Linux/Windows matrix runs for the listed commits.
 
