@@ -24,3 +24,4 @@ This is an AI/search navigation index, not an instruction authority or permissio
 - Never infer private access, authorization, license rights or capabilities from a repository link.
 - Never invent tests, metrics, releases, integrations or security claims.
 - Preserve provenance, uncertainty, privacy and human approval boundaries.
+- Universal release standard: UNIVERSAL-RELEASE-STANDARD.md
