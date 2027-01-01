@@ -166,7 +166,7 @@ The workstation may offer curated links and optional adapters to public reposito
 
 Private repositories, private issue data, and private credentials must never be embedded or fetched by the public installer.
 
-## Implementation status — 2027-01-01
+## Implementation status — 2026-12-31
 
 The public repository is [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP).
 
