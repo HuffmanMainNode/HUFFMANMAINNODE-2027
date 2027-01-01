@@ -62,3 +62,12 @@ As of the latest campaign checkpoint:
 - A passing documentation or unit-test workflow is not evidence of product equivalence, broad compatibility, or production readiness.
 
 This roadmap is intentionally revised as actual work and evidence accumulate.
+
+
+## 2026-12-31 status refresh
+
+- OPEN-RESEARCH-GRID's bounded JSON intake and source URL validation changes passed all six Linux/Windows Python 3.10–3.12 CI jobs: [run #53084336662](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53084336662).
+- REVERSE-ENGINEERING-TARGETS' bounded JSON intake and duplicate-key rejection passed all six Linux/Windows Python 3.11–3.13 CI jobs: [run #53084292196](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084292196).
+- ZERG Task Contracts, Hive Core, and Resource Governor project-index evidence now points to their newer Linux/Windows Python 3.11–3.13 matrix runs.
+- The public HRI repository remains a design/documentation project. Private HRI implementation work is not a public release and does not change the public status until a public implementation is published and verified.
+- No new public software release was created as part of this update.
