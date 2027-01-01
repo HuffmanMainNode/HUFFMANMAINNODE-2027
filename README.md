@@ -88,3 +88,8 @@ Material project decisions, releases, validation outcomes, and corrections shoul
 **One creator. Multiple projects. One public record of progress.**
 
 **Build Outside the Gate.**
+
+
+## Campaign versioning
+
+- [01.01A Climb Registry](CLIMB-REGISTRY.md) — evidence-backed baseline, numbered work items and upgrade gates.
