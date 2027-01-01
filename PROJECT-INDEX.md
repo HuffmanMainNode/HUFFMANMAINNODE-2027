@@ -129,49 +129,50 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 
 ### 12. ZERG execution foundations
 
-The following repositories are reusable infrastructure components. Their current local capabilities are real, but they are not yet a federated distributed swarm. The CI links below refer to the latest recorded full Linux/Windows matrix runs for the listed commits.
+These components are independently installable foundations with distinct responsibilities. The first cross-repository path now connects Base Camp Rusty, ZERG Task Contracts and the local Hive queue. It is not yet a live agent execution system.
 
 #### ZERG-TASK-CONTRACTS
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS
-- **Known implementation:** Versioned JSON Schema validation for task contracts and verification receipts; deterministic write-path conflict analysis; CLI and tests. Task Contract 0.2.0 now accepts optional unique required-capability identifiers for worker matching.
-- **Evidence:** The schema change passed all six Linux/Windows Python 3.11–3.13 jobs on commit a31406f2755d4f83094865c42e5fbdba21cea0df: https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53087238980
-- **Limit:** Capability labels are dispatch metadata, not proof of competence or authorization.
-- **Status:** IN DEVELOPMENT
-- **Limit:** Contract validation and conflict analysis do not themselves enforce sandbox, filesystem, or network isolation.
+- **License:** MIT.
+- **Implementation:** Versioned JSON Schema validation for task contracts and verification receipts; deterministic write-path conflict analysis; duplicate-key rejection; and the `zerg-contract import-rusty` adapter from Base Camp task TOML to canonical JSON.
+- **Adapter safety:** Emits no write-path, network, shell or secret grants; preserves forbidden paths and output budgets; requires human approval; refuses to overwrite output; rejects unsupported tool grants.
+- **Evidence:** Full Linux/Windows Python 3.11–3.13 test matrix passed on exact commit `7e8cd17ca1498b8cb6005ccf5c1ecdc6f1550f6d` ([run 53095528229](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53095528229)). Python source/wheel, SBOM and checksums built and installed successfully ([package run 53095528184](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53095528184)).
+- **Limit:** Schema validation does not enforce OS permissions or runtime isolation.
 
 #### ZERG-HIVE-CORE
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-HIVE-CORE
-- **Known implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, CLI and tests. New work adds required-capability matching for Task Contract 0.2.0 and hourly queue aging to reduce starvation of long-waiting lower-priority tasks. Both changes passed the six-job Linux/Windows Python 3.11–3.13 matrix: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087479931.
-- **Status:** IN DEVELOPMENT
-- **Limit:** Capability matching relies on operator-provided declarations; cooldown is operator-scheduled rather than automatically derived from workload/health; principal type is not identity authentication; no proof of competence, peer-to-peer transport, or federation. Worker lifecycle states (COOLDOWN, MAINTENANCE, QUARANTINED, OFFLINE, DRAINING, RETIRED), timed cooldowns, reasoned state transitions, worker roster/utilization, and CLI support passed all six Linux/Windows Python 3.11–3.13 jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53088203429. Worker heartbeat, database migration, stale-liveness reporting, and non-mutating doctor diagnostics are included in this verified head. Worker registrations explicitly disclose human, agent, or service principal type; this is metadata, not authentication.
+- **License:** MIT.
+- **Implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, worker lifecycle and health diagnostics.
+- **Integration:** A consumer-side test imports a Rusty task via ZERG Task Contracts, validates it, and admits it into Hive's local queue. The Linux/Windows Python 3.11–3.13 matrix passed on exact commit `1b347210e50f76b81dca7f2357b07eb63623baca` ([run 53095610731](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53095610731)). Independent Python package, SBOM and checksum build passed ([package run 53095610742](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53095610742)).
+- **Limit:** Queue admission and lease lifecycle do not start workers, invoke models or execute tasks. Capability matching relies on operator-provided declarations; principal type is metadata, not authentication. No federation or proof of competence.
 
 #### ZERG-RESOURCE-GOVERNOR
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR
-- **Known implementation:** Local process supervision, wall-clock timeout, POSIX CPU/address-space limits, minimal environment allowlist, output digests, CLI and tests.
-- **Evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/actions/runs/53082738476
-- **Status:** IN DEVELOPMENT
-- **Limit:** Windows hard CPU/memory Job Object enforcement, filesystem isolation, and network egress isolation are not implemented.
+- **License:** MIT.
+- **Implementation:** Local process supervision, wall-clock timeout, POSIX CPU/address-space limits, minimal environment allowlist, output digests and CLI.
+- **Evidence:** Independent package/SBOM/checksum build passed: https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/actions/runs/53093479298.
+- **Limit:** Windows hard CPU/memory Job Object enforcement, filesystem isolation and network egress isolation are not implemented.
 
 #### ZERG-OBSERVATORY
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-OBSERVATORY
-- **Known implementation:** Append-only JSONL event ledger with SHA-256 hash-chain verification, JSON Schema validation, SQLite query projection, index rebuild, idempotent append, tamper detection, bounded event size, and concurrent append tests.
-- **Latest CI evidence:** A raw jsonschema validation exception was escaping the public append API; it is now normalized to the ledger's LedgerError domain type. The full test suite and CLI entrypoint passed after the fix: https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/actions/runs/53091862133
-- **Status:** IN DEVELOPMENT
-- **Limit:** The hash chain does not independently prove authorship, trusted time, or completeness. No WAN transport or independent security certification is claimed.
+- **License:** MIT.
+- **Implementation:** Append-only JSONL event ledger with SHA-256 hash-chain verification, JSON Schema validation, SQLite projection, index rebuild, idempotent append, tamper detection, bounded event size and concurrent append tests.
+- **Evidence:** Public API schema exceptions were normalized into the ledger error domain; tests passed: https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/actions/runs/53091862133. Independent package/SBOM/checksum build passed: https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/actions/runs/53093482516.
+- **Limit:** Hash chains do not independently prove authorship, trusted time or completeness. No WAN transport or independent security certification.
 
 #### ZERG-SAFE-WORKSPACES
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES
-- **Known implementation:** Clean Git clone, contract-scoped filtered source view, Docker execution policy with network disabled, read-only root filesystem, non-root digest-pinned image, dropped capabilities, no-new-privileges, PID/CPU/memory limits, scoped read-write mounts, patch export, and scope/symlink audit.
-- **Evidence:** Linux/Windows Python 3.11–3.13 unit matrix passed: https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089369674
-- **Status:** IN DEVELOPMENT
-- **Limit:** Hosted CI mocks Docker; no live daemon or adversarial escape testing. No native Windows AppContainer or Linux Landlock/bubblewrap backend. Resource Governor supplies host supervision; platform enforcement limits remain as documented.
+- **License:** MIT.
+- **Implementation:** Contract-scoped filtered Git workspaces, Docker policy with network disabled, read-only root filesystem, non-root digest-pinned image, dropped capabilities, no-new-privileges, PID/CPU/memory limits, scoped read-write mounts, patch export and scope/symlink audit.
+- **Evidence:** Current task-contract dependency pin and Linux/Windows Python 3.11–3.13 tests passed: https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53095488894. Independent package/SBOM/checksum build passed: https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53095488872.
+- **Limit:** Hosted CI mocks Docker; no live daemon or adversarial escape testing. No native Windows AppContainer or Linux Landlock/bubblewrap backend.
 
 #### ZERG-AGENT-CONTINUITY-CENTER and ZERG-WORKER-KIT
 - **Repositories:** https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER and https://github.com/HuffmanMainNode/ZERG-WORKER-KIT
-- **Known implementation:** ZERG-AGENT-CONTINUITY-CENTER contains continuity schemas/examples. ZERG-WORKER-KIT contains declarative skill manifests plus capability-evidence schema states CLAIMED, OBSERVED, VERIFIED, DISPUTED, EXPIRED, and REVOKED; VERIFIED evidence requires independent reviewer and artifact references.
-- **Evidence:** Worker capability-evidence schema validation passed seven Linux/Windows Python 3.11–3.13 tests: https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53088694634
-- **Status:** SCHEMA FOUNDATION
-- **Limit:** No executable continuity service, capability-evidence store, cryptographic reviewer identity, reviewer authorization service, or Hive scheduling integration.
+- **License:** MIT for both.
+- **Implementation:** Continuity schemas/examples; Worker Kit declarative skill manifests and capability-evidence states CLAIMED, OBSERVED, VERIFIED, DISPUTED, EXPIRED and REVOKED.
+- **Evidence:** Worker Kit schema validation passed: https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53088694634. Independently downloadable source/documentation bundles built for Worker Kit and Continuity Center ([Worker Kit](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53093493330), [Continuity](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/actions/runs/53093500969)).
+- **Limit:** No executable continuity service, capability-evidence store, cryptographic reviewer identity, reviewer authorization service or Hive scheduling integration.
 
 ## Registration rule
 
