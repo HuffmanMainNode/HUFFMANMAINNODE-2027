@@ -76,3 +76,8 @@ Every promotion records the previous baseline, target baseline, affected reposit
 - Post-merge main run [#53203702477](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203702477) passed Linux/Windows, supply-chain and wheel-reproducibility. Source/docs bundle [#53203702421](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203702421) passed.
 - HRI [PR #8](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/pull/8) merged documentation clarifying tag-only provenance attestation.
 - REL-0001 remains open for clean-host install, independent asset/checksum/SBOM/license inspection, first owner-approved tag-triggered attestation verification and explicit release approval. No tag or release exists.
+
+
+## HRI artifact inspection update — 2027-01-01
+
+CI artifacts from HRI release package run #53203501968 were downloaded and structurally inspected. Linux package contained the ELF64 x86_64 core, Python wheel, SPDX 2.3 SBOM, third-party notices and license archive; Windows package contained the PE32+ x86_64 core. Both ZIP SHA-256 digests matched GitHub artifact metadata. This does not replace clean-host installation, final release checksums, tag-only provenance attestation or owner approval. REL-0001 remains open; no version tag/release exists.
