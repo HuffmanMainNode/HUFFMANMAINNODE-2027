@@ -53,11 +53,11 @@ The project index is updated when a project changes status. The changelog record
 ## Current baseline
 
 As of the latest campaign checkpoint:
-- OPEN-CAPABILITY-LAB has an initial scaffold and recorded successful CI evidence; its first target capability reconstruction has not yet been established.
-- OPEN-RESEARCH-GRID has a Python CLI, registry validation, tests, and a latest observed successful CI run.
-- REVERSE-ENGINEERING-TARGETS has an initial local validator and a successful initial CI run; persistent, automated collection and formal schema work remain open.
+- OPEN-CAPABILITY-LAB has a Python dossier CLI and tests; Linux + Windows Python 3.11–3.13 matrix passed. Its first target capability reconstruction has not yet been established.
+- OPEN-RESEARCH-GRID has a Python CLI, registry validation, tests, and a passing Linux + Windows Python 3.10–3.12 matrix.
+- REVERSE-ENGINEERING-TARGETS has a local JSON validator and tests; Linux + Windows Python 3.11–3.13 matrix passed. Persistent automated collection remains open.
 - OPEN-DISTRIBUTED-AGENT-FABRIC has architecture and ecosystem documentation only; no runtime is released.
-- Huffman Reverse Intelligence (HRI) has a pre-alpha design PR and an EGIR research specification; no public analysis engine is implemented or released.
+- Huffman Reverse Intelligence (HRI) has an open pre-alpha design PR and an EGIR research specification; Linux + Windows documentation checks pass, but no public analysis engine is implemented or released.
 - REVERSE-ENGINEER-EVERYTHING remains the public campaign roadmap and target register.
 - A passing documentation or unit-test workflow is not evidence of product equivalence, broad compatibility, or production readiness.
 
