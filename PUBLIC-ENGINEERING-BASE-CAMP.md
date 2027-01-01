@@ -16,6 +16,9 @@ This repository is the public-facing engineering portfolio and navigation hub. T
 - [ZERG Task Contracts](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS)
 - [ZERG Resource Governor](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR)
 - [ZERG Observatory](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY)
+- [ZERG Safe Workspaces](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES)
+- [ZERG Worker Kit](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT)
+- [Open Intelligence Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange)
 
 ## Open development team objective
 
@@ -32,15 +35,21 @@ The system is intended to provide:
 
 ## Verified implementation snapshot
 
-ZERG-HIVE-CORE main commit `e88e3443db75a2abc78485767ca70a1ad52df77a` passed all six exact-head Linux/Windows Python 3.11–3.13 jobs: [run #53088422165](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53088422165).
+ZERG-HIVE-CORE verified implementation head `7a86a715dc4b45911078352ad3cf31b4485d61da` passed all six exact-head Linux/Windows Python 3.11–3.13 jobs: [run #53088203429](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53088203429).
 
 Hive currently provides a local SQLite scheduler, role/adapter and required-capability matching, per-worker/global concurrency limits, queue aging, worker lifecycle states including COOLDOWN and MAINTENANCE, roster capacity/heartbeat reporting, lease lifecycle, cancellation/recovery, and signed receipt acceptance.
 
-These features do not establish a complete enterprise dev team. Worker skill declarations are not verified competence. Timed cooldown is an operator-configured scheduling pause, not adaptive fatigue or health detection; quarantine remains operator-controlled. There is no complete worker execution adapter, OS sandbox, tamper-evident Observatory integration, secure social adapter, or multi-host scheduler yet.
+These features do not establish a complete enterprise dev team. Worker skill declarations are not verified competence. Timed cooldown is an operator-configured scheduling pause, not adaptive workload/health scoring; quarantine remains operator-controlled. Principal labels are not cryptographic identity authentication. There is no complete worker execution adapter, OS sandbox, tamper-evident Observatory integration, secure social adapter, or multi-host scheduler yet.
 
 ## Secure execution boundary
 
-[ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) now pins its Task Contracts and Resource Governor dependencies to exact Git commits. It provides filtered workspace views and a Docker execution policy with digest-pinned non-root images, deny-all network, read-only root/view, scoped write mounts, dropped capabilities, no-new-privileges, and resource limits. It rejects tracked symlinks overlapping declared scopes. All six Linux/Windows Python 3.11–3.13 unit jobs passed [run #53089369674](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089369674). Docker is mocked in hosted CI; live-daemon and adversarial escape tests remain outstanding. Windows native AppContainer and Linux Landlock backends are not implemented.
+[ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) now pins its Task Contracts and Resource Governor dependencies to exact Git commits. It provides filtered workspace views and a Docker execution policy with digest-pinned non-root images, deny-all network, read-only root/view, scoped write mounts, dropped capabilities, no-new-privileges, and resource limits. It rejects tracked symlinks overlapping declared scopes. All six Linux/Windows Python 3.11–3.13 unit jobs passed [run #53089984163](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089984163), including a regression for orphan-container cleanup when the resource supervisor report is missing. Docker is mocked in hosted CI; live-daemon and adversarial escape tests remain outstanding. Windows native AppContainer and Linux Landlock backends are not implemented.
+
+## Community operations and communications foundation
+
+[Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) now contains a bounded untrusted community-message normalizer for Discord, Telegram, and X; reusable Discord Ed25519, Telegram secret-token, and X HMAC/CRC verification primitives; and a local SQLite review inbox with idempotent intake and pending/approved/rejected review states. Even an approved record remains execution-disabled.
+
+The latest exact-head CI run #53090109805 is still in progress. Do not treat this as verified until all six Linux/Windows Python 3.11–3.13 jobs pass. No live HTTP webhook server, Discord PING/PONG endpoint, Telegram bot service, X webhook endpoint, authenticated moderator identity, or outbound publisher is implemented. X API is pay-per-use; manual human-approved publishing must remain available without API credentials.
 
 ## New capability-evidence foundation
 
@@ -48,9 +57,10 @@ These features do not establish a complete enterprise dev team. Worker skill dec
 
 ## Current status labels
 
-- **IMPLEMENTED + CI VERIFIED:** ZERG-HIVE-CORE local scheduler baseline, at the exact commit and run linked above.
+- **IMPLEMENTED + CI VERIFIED:** ZERG-HIVE-CORE local scheduler baseline; ZERG-SAFE-WORKSPACES mocked Docker policy and cleanup regression tests, at the exact commits and runs linked above.
 - **ARCHITECTURE PUBLISHED:** ODAF open development-team operating model and runtime integration baseline.
-- **NOT YET IMPLEMENTED:** unified identity/trust registry, evidence-backed capability registry, adaptive fair scheduler, automated reliability cell, end-to-end worker execution, complete social gateways, and multi-host fabric.
+- **IN PROGRESS / CI PENDING:** OIX community normalizer, webhook verification helpers, and local review inbox.
+- **NOT YET IMPLEMENTED:** unified cryptographic human/agent/service identity and trust registry, evidence-backed capability registry, adaptive fair scheduler, automated reliability cell, end-to-end Hive-to-Safe-Workspaces worker execution, live social gateways, and multi-host fabric.
 - **LICENSE REVIEW REQUIRED:** ODAF and ZERG-CODING-MASTER currently do not declare an OSI-approved license. Public visibility alone does not grant reuse rights.
 
 ## Engineering rules
