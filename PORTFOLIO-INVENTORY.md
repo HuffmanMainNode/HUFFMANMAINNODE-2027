@@ -198,7 +198,7 @@ The following main-branch workflows produced downloadable Actions artifacts. The
 | [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) | [53094137228](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative/actions/runs/53094137228) | Source/documentation archive, SHA-256 | `sha256:81710ab1072a56a2dc96ea660a864584fa8024aa0e7634002db3bad88cd57ca2` |
 | [XQC-ZERG-CODING-PROFILE](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE) | [53094206984](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE/actions/runs/53094206984) | Source/documentation archive, SHA-256 | `sha256:89a3fdbb3b0c40f5c1192483012ab66c48a3785c45209eb5167ccc70c4668ac9` |
 
-Base Camp's Linux/Windows Rusty binary packaging is in progress on the latest source head. Huffman Protocol retains its experimental v0.1.0 prerelease; its current release asset is a ZIP containing the Python distributions and checksum manifest. No new permanent releases have been published in this pass.
+Base Camp's Linux/Windows Rusty binary packages were built and verified on exact commit `6b0a5a81c4dd56b00ca17a73a326d4f25c319514` (#53093741920). Huffman Protocol retains its experimental v0.1.0 prerelease; its current release asset is a ZIP containing the Python distributions and checksum manifest. No new permanent releases have been published in this pass.
 
 ## Licensing audit — 2027-01-01
 
