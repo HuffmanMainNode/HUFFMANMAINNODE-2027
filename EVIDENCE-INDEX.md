@@ -40,3 +40,18 @@
 - Review all target registry and adjacent initiative records before any promotion to 01.01B.
 
 No campaign-wide stable release or HRI permanent release is claimed. A green CI result validates only the checks actually run on the exact commit.
+
+
+## ZERG component suite and OIX
+
+| Repository | Exact main commit | Evidence | Boundary |
+|---|---|---|---|
+| [ZERG-HIVE-CORE](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) | `7aa63ef4b9d595332875ca7ddf56704fecf2db1f` | [Scheduler tests](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53096141860); [package build](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53096141899) — passed | Scheduler component; do not infer full distributed runtime |
+| [ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) | `ed656303ce999e7f1051a496c845226e2d0ebeb3` | [Workspace tests](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53095488894); [package build](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53095488872) — passed | Workspace isolation component; verify security boundary claims independently |
+| [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | `8e173e8b11f270b69119194ebaa9514705c318d0` | [Source/docs bundle](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53093493330); [schema validation](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53093493343) — passed | Worker contracts/schema, not proof of production worker runtime |
+| [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) | `4f7b9e65fc078321d81f344130ba0f6a9d496b67` | [Contract tests](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53096146388); [package build](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53096146418) — passed | Contract library |
+| [ZERG-RESOURCE-GOVERNOR](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR) | `ab9e6d906545065218270c5ac0214c84055a9e4e` | [Governor tests](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/actions/runs/53093479331); [package build](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/actions/runs/53093479298) — passed | Resource-governance component |
+| [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM) | `35b3a65f12b6ee2fc60a33c60a0fa3d5c409d5b0` | [Source/documentation bundle](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM/actions/runs/53093992892) — passed | Documentation/schema index; no live scheduler runtime claimed |
+| [Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | `3cf63c969d7914d6dae2f7d7a7b45d7c34b1f43e` | [OIX CI](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53093655433); [package build](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53093655423) — passed | Shared interoperability contract |
+
+A refreshed root-file check confirms the six ZERG/agent-fabric repositories above have MIT LICENSE files with the same content blob SHA `47efc493c9ad22ebbdcd344e90a7f1ccb5009998`. This records declared license-file presence only. Source provenance, copied/generated code, dependency compatibility and third-party notices remain under GOV-0001 review.
