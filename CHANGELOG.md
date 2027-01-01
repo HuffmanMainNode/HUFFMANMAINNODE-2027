@@ -104,3 +104,12 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Expanded security regression checks to Linux and Windows.
 - Exact-head run [#53087188029](https://github.com/HuffmanMainNode/Cui-Bono-Audit-Tool/actions/runs/53087188029) passed both OS jobs.
 - Capability boundaries remain unchanged: no sandbox, no universal security certification, and legacy phase modules remain prototypes.
+
+
+## 2026-12-31 — Capability-aware team dispatch foundation
+
+- ZERG-TASK-CONTRACTS Task Contract 0.2.0 gained an optional unique required_capabilities list. Schema commit a31406f2755d4f83094865c42e5fbdba21cea0df passed all six Linux/Windows Python 3.11–3.13 jobs in run #53087238980.
+- ZERG-HIVE-CORE now checks every required capability against the worker's registered capability set before issuing a lease.
+- ZERG-HIVE-CORE adds hourly queue aging to reduce starvation of long-waiting lower-priority tasks.
+- Hive exact-head Linux/Windows Python 3.11–3.13 verification is pending at run #53087373595; do not mark these scheduler changes verified until all six jobs pass.
+- Capability labels are operator-provided matching metadata, not proof of competence or authorization.
