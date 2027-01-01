@@ -82,3 +82,9 @@ Material project decisions, releases, validation outcomes, and corrections shoul
 ## Public engineering headquarters
 
 See the [Public Engineering Base Camp](PUBLIC-ENGINEERING-BASE-CAMP.md) for the open development-team mission, public repository navigation, verified implementation status, and the distinction between public materials and the private operational Base Camp.
+
+## Public Linux Base Camp
+
+The standalone Linux workstation specification is now published: [PUBLIC-LINUX-BASE-CAMP-SPEC.md](PUBLIC-LINUX-BASE-CAMP-SPEC.md).
+
+The planned `HUFFMAN-LINUX-BASE-CAMP` repository will contain a reproducible, local-first workstation installer, beginner and expert profiles, curated open-source development/security/OSINT tooling, supply-chain verification, and optional user-controlled communications adapters. Every installation is independent by default. The specification is not a released installer; implementation and release gates are tracked separately.
