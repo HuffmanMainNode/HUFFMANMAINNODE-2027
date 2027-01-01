@@ -86,3 +86,8 @@ HUFFMAN CYBER OBSERVATORY commit `f8796fe4355e8f1d7bd59e95eb72569a14b87c69` pass
 ### Huffman Protocol cross-platform checkpoint
 
 Huffman Protocol commit `fe54b0bcff735ebbb127c28c6802e4b7525918de` passed the expanded Linux/Windows Python 3.11–3.13 matrix and A2A adapter checks, all eight jobs: [run #53086739793](https://github.com/HuffmanMainNode/Huffman-Protocol/actions/runs/53086739793). The Windows fixture issue was corrected without weakening exact-byte evidence verification. The v0.1.0 prerelease still requires asset-content and installation review before promotion.
+
+
+### Open Intelligence Exchange cross-platform checkpoint
+
+Open Intelligence Exchange commit `4733657d6b82f4149b0b2a0d3cd3d6846c8b517f` passed all six Linux/Windows Python 3.11–3.13 jobs: [run #53086388871](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53086388871). The matrix exposed and helped correct a Windows SQLite handle-lifecycle defect. Transport and multi-node demonstration remain experimental and loopback-scoped; this does not establish WAN federation or automatic peer trust.
