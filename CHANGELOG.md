@@ -181,3 +181,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Updated OIX adapter documentation with official platform requirements and cost constraints. X API is pay-per-use; manual human-approved publishing remains the no-API-cost fallback.
 - Exact-head OIX Linux/Windows Python 3.11–3.13 CI is pending at run #53088872528. Do not mark these helpers verified until all six jobs pass.
 - Live HTTP server, replay/deduplication persistence, platform SDK integrations, moderation queue, and outbound publisher remain unimplemented.
+
+
+### Durable community review inbox — in verification
+
+- Added SQLiteCommunityInbox with idempotent platform/message intake, conflict detection when a platform reuses an ID for changed content, and durable PENDING_REVIEW / APPROVED / REJECTED states.
+- Every stored record remains UNTRUSTED and execution_authorized=false, even after an APPROVED moderation decision. Approval does not execute work or grant tool permissions.
+- Added actor/reason decision records, bounded pending listing, SQLite transactions, and POSIX database-file permissions.
+- Exact-head OIX Linux/Windows Python 3.11–3.13 CI is pending; live webhook servers, authenticated moderator identity, platform SDK adapters, and outbound publishing remain unimplemented.
