@@ -38,6 +38,10 @@ Hive currently provides a local SQLite scheduler, role/adapter and required-capa
 
 These features do not establish a complete enterprise dev team. Worker skill declarations are not verified competence. Timed cooldown is an operator-configured scheduling pause, not adaptive fatigue or health detection; quarantine remains operator-controlled. There is no complete worker execution adapter, OS sandbox, tamper-evident Observatory integration, secure social adapter, or multi-host scheduler yet.
 
+## New capability-evidence foundation
+
+[ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) now publishes a capability-evidence schema and anti-fabrication lifecycle rules. It distinguishes claimed, observed, independently verified, disputed, expired, and revoked evidence. The schema fixture and seven tests passed all six Linux/Windows Python 3.11–3.13 jobs: [run #53088694634](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53088694634). This is a validated schema contract, not a deployed evidence store or cryptographic reviewer identity service.
+
 ## Current status labels
 
 - **IMPLEMENTED + CI VERIFIED:** ZERG-HIVE-CORE local scheduler baseline, at the exact commit and run linked above.
