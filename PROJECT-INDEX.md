@@ -64,7 +64,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Reverse-engineering workbench / binary analysis
 - **Purpose:** Local-first, evidence-driven analysis workbench for authorized software, binary, firmware, protocol, and technical-artifact research.
 - **Known implementation:** Public pre-alpha design documentation and the Evidence-Guided Iterative Reconstruction (EGIR) research specification are in open PR #1.
-- **Validation:** Linux + Windows documentation checks passed both jobs: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53075692716
+- **Validation:** Linux + Windows documentation checks passed both jobs: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53075936567
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
 - **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
 
