@@ -32,7 +32,7 @@ The system is intended to provide:
 
 ## Verified implementation snapshot
 
-ZERG-HIVE-CORE main commit `e8f5cfd10231d4756c74843b60a39a4a2ca1b2fb` passed all six exact-head Linux/Windows Python 3.11–3.13 jobs: [run #53088340325](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53088340325).
+ZERG-HIVE-CORE main commit `e88e3443db75a2abc78485767ca70a1ad52df77a` passed all six exact-head Linux/Windows Python 3.11–3.13 jobs: [run #53088422165](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53088422165).
 
 Hive currently provides a local SQLite scheduler, role/adapter and required-capability matching, per-worker/global concurrency limits, queue aging, worker lifecycle states including COOLDOWN and MAINTENANCE, roster capacity/heartbeat reporting, lease lifecycle, cancellation/recovery, and signed receipt acceptance.
 
