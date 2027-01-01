@@ -117,12 +117,14 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP
 - **Category:** Linux workstation / developer infrastructure / agent engineering
 - **Purpose:** Independent local-first Linux terminal base for open-source development, DevOps, defensive security, passive OSINT, authorized reverse engineering, and user-composed agent teams.
-- **Known implementation:** Ubuntu/Debian apt installer with five profiles; curated tool, package and public-ecosystem manifests; Rusty Rust CLI for generating and inspecting agent identities, swarm composition plans and scoped task contracts; CLI integration tests and local install verification.
-- **Latest CI evidence:** Rust formatting, unit tests, agent/swarm/task CLI flows, local package installation, installer syntax/profile tests, and JSON manifests passed: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53091450158
+- **Known implementation:** Ubuntu/Debian apt installer with five profiles; curated tool, package and public-ecosystem manifests; Rusty Rust CLI for generating and inspecting agent identities, swarm composition plans and scoped task contracts. Rusty now validates its strict supported TOML subset, rejects duplicate/unknown fields, checks types, bounds budgets, denies network/privilege by default, and enforces safe relative workspace paths.
+- **Latest CI evidence:** Linux and Windows Rust formatting, unit tests, CLI install, installer tests, and manifest validation passed on exact commit `6b0a5a81c4dd56b00ca17a73a326d4f25c319514`: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53093741973
+- **Release artifacts:** Independent Linux and Windows x86-64 Rusty packages built on the same commit: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53093741920. Artifact digests: Linux `sha256:bc2b20daaab27bf41ca88a1336a7cee2f284c0a9f2e9f1b751e25ebb47dc60ad`; Windows `sha256:ceb7ca48fe5cbb84cc81a01d5570f085038d2b28af983c27b2a4a9b665144906`.
+- **License:** Apache-2.0.
 - **AI discovery:** Root AGENTS.md, llms.txt, CLAUDE.md, GEMINI.md and .github/copilot-instructions.md; docs/AGENT-COMMUNICATION.md defines the future message envelope, team roles, continuity and runtime acceptance gates. These are context/design files, not a live communication runtime.
-- **Status:** IN DEVELOPMENT — functional installer and configuration CLI exist; live AI execution, sandboxed workers, strict TOML validation, model adapters and inter-agent communication are not yet implemented. Latest AI-guidance/documentation commits are awaiting exact-head CI; prior code/test run #53091455912 passed.
+- **Status:** Functional workstation foundation and strict project-specific configuration validator. Full TOML 1.0 compatibility, schema migrations, live AI execution, sandboxed workers, provider adapters and inter-agent communication runtime remain unimplemented.
 - **Security boundary:** No telemetry, default listener, remote shell, automatic swarm join, or root-running agents. Public projects are reference-only until individually reviewed.
-- **Not yet claimed:** Complete hardened distribution, operational AI swarm, signed release, independent security audit, or certification.
+- **Not yet claimed:** Complete hardened distribution, operational AI swarm, permanent GitHub Release, independent security audit, or certification.
 
 ### 12. ZERG execution foundations
 
