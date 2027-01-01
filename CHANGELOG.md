@@ -96,3 +96,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Defined Discord and Telegram community adapters and an approval-gated X publishing adapter. Social messages are untrusted inputs and cannot bypass the internal policy/approval plane.
 - Updated the project index and public portfolio README with accurate status boundaries.
 - The ODAF repository remains architecture/documentation only. No enterprise team runtime, scheduler extension, or social adapter has been implemented. No OSI-approved license is selected yet; open-source redistribution remains blocked pending license selection and third-party notice review.
+
+
+## 2026-12-31 — CUI BONO license and CI alignment
+
+- Corrected CUI BONO package metadata to match the existing MIT LICENSE and clarified the terms boundary for trademarks and third-party assets.
+- Expanded security regression checks to Linux and Windows.
+- Exact-head run [#53087188029](https://github.com/HuffmanMainNode/Cui-Bono-Audit-Tool/actions/runs/53087188029) passed both OS jobs.
+- Capability boundaries remain unchanged: no sandbox, no universal security certification, and legacy phase modules remain prototypes.
