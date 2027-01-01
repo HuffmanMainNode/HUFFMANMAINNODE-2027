@@ -68,6 +68,15 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
 - **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
 
+### 7. HUFFMAN DEFENSIVE INTELLIGENCE (HDI)
+- **Repository:** https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence
+- **Category:** Local evidence integration / defensive intelligence
+- **Purpose:** Normalize and validate evidence from independent project adapters and persist it through auditable local journals.
+- **Known implementation:** Versioned event envelopes, source adapters, JSONL and SQLite journals, transactional outbox/leases, OIX authenticated ingress, and Open-Swarm import paths. Adapters do not independently fetch upstream data; OIX signature verification and trust-store boundaries remain explicit.
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence/actions/runs/53085502108
+- **Status:** IN DEVELOPMENT
+- **Not yet claimed:** WAN transport, distributed consensus, production PKI, automatic peer trust, or an independent security audit.
+
 ### 7. ZERG execution foundations
 
 The following repositories are reusable infrastructure components. Their current local capabilities are real, but they are not yet a federated distributed swarm. The CI links below refer to the latest recorded full Linux/Windows matrix runs for the listed commits.
