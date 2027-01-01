@@ -41,7 +41,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Research tooling / evidence-driven capability investigation
 - **Purpose:** Linux-first research workflow for identifying technology targets, studying public knowledge, mapping capabilities, and validating independent implementations.
 - **Known implementation:** Python package and CLI with bounded (1 MiB) JSON record reads, duplicate-key rejection, final-component no-follow open where supported, regular-file and modification checks, strict HTTP(S) URL parsing, and automated tests.
-- **Latest CI evidence:** Linux + Windows Python 3.10–3.12 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53092775185
+- **Latest CI evidence:** Linux + Windows Python 3.10–3.12 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53093604422
 - **License:** MIT (root LICENSE and package metadata committed).
 - **Distribution:** Source and wheel artifacts plus SHA-256 manifest built and uploaded; no permanent GitHub Release published yet.
 - **Status:** IN DEVELOPMENT
@@ -52,7 +52,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Target registry / research operations
 - **Purpose:** Structured records for authorized reverse-engineering targets, evidence, scope, and research status.
 - **Known implementation:** Local JSON registry validator and CLI with descriptor-based bounded reads, final-component no-follow open where supported, regular-file and modification checks, duplicate-key rejection, and symlink refusal.
-- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53092778789
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53093790403
 - **License:** MIT (root LICENSE and package metadata committed).
 - **Distribution:** Source and wheel artifacts plus SHA-256 manifest built and uploaded; no permanent GitHub Release published yet.
 - **Status:** IN DEVELOPMENT
