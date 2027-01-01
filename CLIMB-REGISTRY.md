@@ -60,3 +60,11 @@ Every promotion records the previous baseline, target baseline, affected reposit
 
 - [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) is a separate open-source movement. Generation 01 remains 8 preliminary candidates, 0 admitted builds and 5 unassigned slots; [issue #1](https://github.com/HuffmanMainNode/GateSmashers/issues/1) tracks evidence-backed reconciliation. Do not count repositories as admitted builds without explicit review.
 - [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) is a separate initiative. [Issue #1](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative/issues/1) tracks plan and portfolio synchronization. Token and financial status are unverified unless independently evidenced.
+
+
+## 2027-01-01 release-gate update
+
+- **REL-0001:** HRI release workflow correction is under review in [PR #7](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/pull/7). It creates the asset directory before SBOM/license generation, enables PR validation for release-build and supply-chain jobs, and scopes artifact provenance attestation to a version-tag-only job. Exact-head Linux/Windows checks are pending. No tag or release has been created.
+- **OPS-0001:** Private Base Camp has a dedicated AI submission inbox and template. No external AI identity has been granted access; permission provisioning remains an explicit owner decision in private Base Camp issue #9.
+- **GOV-0001:** Six ZERG/agent-fabric repositories declare MIT at root, but source provenance, author intent and third-party dependency/NOTICE review remain open. License-file presence is not redistribution clearance.
+- **CLIMB-0001:** The named pathway/adjacent-repository PR sweep found no open PRs except private Base Camp PR #1 and HRI PR #7. This is not the full account-wide repository or PR audit.
