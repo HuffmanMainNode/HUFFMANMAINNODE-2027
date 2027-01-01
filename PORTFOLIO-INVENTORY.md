@@ -55,7 +55,7 @@ This inventory records the public repositories visible in the account search at 
 | [OIF-Model-Intelligence](https://github.com/HuffmanMainNode/OIF-Model-Intelligence) | Inventory only; detailed source audit pending. |
 | [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive) | Inventory only; archive provenance and source licensing review pending. |
 | [Curated-Modern-OSINT-Tools](https://github.com/HuffmanMainNode/Curated-Modern-OSINT-Tools) | Inventory only; catalog/repository-link and licensing review pending. |
-| [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | Inventory only; detailed source audit pending. |
+| [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | MIT-licensed public archive/topology documentation and scripts; source bundle built (#53094120621). |
 
 ## Distributed systems, ZERG, and mesh foundations
 
@@ -69,11 +69,11 @@ This inventory records the public repositories visible in the account search at 
 | [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | MIT-licensed declarative worker skill manifests and capability-evidence schema; schema tests and independently downloadable source bundle passed (#53093493330). No evidence store, cryptographic reviewer identity, or Hive integration. |
 | [ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) | MIT-licensed filtered contract-scoped Git workspaces, Docker deny-all network/read-only root/non-root image/scoped mounts/resource limits, patch export and scope/symlink audit. Linux/Windows CI and independent package/SBOM/checksum build passed (#53093485936). Hosted CI mocks Docker; live daemon/adversarial escape tests and native Windows AppContainer/Linux Landlock backends remain open. |
 | [ZERG-OBSERVATORY](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY) | MIT-licensed append-only JSONL ledger, SHA-256 chain, SQLite projection, schema checks, idempotent append, tamper detection and concurrent append tests. CI and independent package/SBOM/checksum build passed (#53093482516). No distributed transport or independent security certification. |
-| [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM) | Registry and component map; no executable runtime test suite found in the inspected tree. |
-| [ZERG-STUDIO](https://github.com/HuffmanMainNode/ZERG-STUDIO) | Documentation/examples only in inspected tree. |
-| [ZERG-CODING-STANDARD](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD) | Standards/documentation and scripts; no test suite found in inspected tree. |
-| [ZERG-CODING-MASTER](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER) | Registry and schema documentation; no test suite found in inspected tree. |
-| [ZERG-FEEDBACK-ENGINE](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE) | Documentation/schema foundation; no executable runtime found in inspected tree. |
+| [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM) | MIT-licensed registry and component map; independently downloadable source bundle built (#53093992892). No executable runtime test suite found in inspected tree. |
+| [ZERG-STUDIO](https://github.com/HuffmanMainNode/ZERG-STUDIO) | MIT-licensed documentation and examples; independently downloadable source bundle built (#53094004226). |
+| [ZERG-CODING-STANDARD](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD) | MIT-licensed standards, examples and scripts; documentation validation and source bundle passed (#53094005597). |
+| [ZERG-CODING-MASTER](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER) | MIT-licensed registry/schema documentation; documentation validation and source bundle passed (#53094011749). |
+| [ZERG-FEEDBACK-ENGINE](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE) | MIT-licensed documentation/schema foundation; source bundle built (#53094023652); no executable runtime found in inspected tree. |
 | [repo-mesh-blueprint](https://github.com/HuffmanMainNode/repo-mesh-blueprint) | Mesh node contract and schema templates; detailed source audit pending. |
 | [Multi-Agent-Swarm-Guardrails](https://github.com/HuffmanMainNode/Multi-Agent-Swarm-Guardrails) | Inventory only; detailed source audit pending. |
 | [-Open-Swarm](https://github.com/HuffmanMainNode/-Open-Swarm) | Inventory only / partial source review; detailed audit pending. |
@@ -85,15 +85,15 @@ This inventory records the public repositories visible in the account search at 
 | Repository | Snapshot assessment |
 |---|---|
 | [HUFFMANMAINNODE-2027](https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027) | Public portfolio and status record. |
-| [HuffmanMainNode](https://github.com/HuffmanMainNode/HuffmanMainNode) | Profile repository. |
-| [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) | Governance/initiative documents; no test suite found in inspected tree. |
-| [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) | Independent movement/governance and generation documentation; runtime audit pending. |
-| [GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN) | Historical project archive and lessons learned; runtime audit pending. |
-| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | Small event/experiment repository; audit pending. |
+| [HuffmanMainNode](https://github.com/HuffmanMainNode/HuffmanMainNode) | Profile repository; MIT license and source bundle added (#53094089031). |
+| [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) | MIT-licensed initiative documentation and scripts; license scope clarified, documentation validation and source bundle passed (#53094137228). Participating repositories retain their own licenses. |
+| [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) | Independent movement/governance and generation documentation; MIT license and source bundle added (#53094075929). Runtime audit remains separate. |
+| [GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN) | Historical project archive and lessons learned; MIT license and source bundle added (#53094082239). Archive/evidence provenance remains subject to source review. |
+| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | MIT-licensed event/collection experiment; source bundle built (#53094099338). Collection manifest validation was pending at last check. |
 | [Halloween-OSINT-2026](https://github.com/HuffmanMainNode/Halloween-OSINT-2026) | OSINT project; audit pending. |
 | [Halloween2-OSINT-2026](https://github.com/HuffmanMainNode/Halloween2-OSINT-2026) | Empty or near-empty repository at snapshot; no capability claim. |
-| [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | Empty or near-empty repository at snapshot; no capability claim. |
-| [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | Inventory only; implementation status pending. |
+| [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | MIT-licensed README/archive project; source bundle built (#53094112449). |
+| [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | MIT-licensed project manifest and OSINT guide; project manifest validation and source bundle passed (#53094114128). |
 | [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace) | Inventory only; detailed source audit pending. |
 | [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | Inventory only; detailed source audit pending. |
 
@@ -130,29 +130,29 @@ The following repositories were present in the public account inventory but have
 
 - [Curated-Modern-OSINT-Tools](https://github.com/HuffmanMainNode/Curated-Modern-OSINT-Tools)
 - [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive)
-- [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology)
+| [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | MIT-licensed public archive/topology documentation and scripts; source bundle built (#53094120621). |
 - [OIF-Cyber-Intelligence](https://github.com/HuffmanMainNode/OIF-Cyber-Intelligence)
 - [OIF-Conformance-Lab](https://github.com/HuffmanMainNode/OIF-Conformance-Lab)
 - [OIF-Collective-Intelligence](https://github.com/HuffmanMainNode/OIF-Collective-Intelligence)
 - [OIF-Systems-Intelligence](https://github.com/HuffmanMainNode/OIF-Systems-Intelligence)
 - [OIF-Model-Intelligence](https://github.com/HuffmanMainNode/OIF-Model-Intelligence)
 - [Multi-Agent-Swarm-Guardrails](https://github.com/HuffmanMainNode/Multi-Agent-Swarm-Guardrails)
-- [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative)
-- [XQC-ZERG-CODING-PROFILE](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE)
-- [ZERG-FEEDBACK-ENGINE](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE)
+| [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) | MIT-licensed initiative documentation and scripts; license scope clarified, documentation validation and source bundle passed (#53094137228). Participating repositories retain their own licenses. |
+| [XQC-ZERG-CODING-PROFILE](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE) | MIT-licensed coding profile, registry and schema templates; source bundle built (#53094206984). |
+| [ZERG-FEEDBACK-ENGINE](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE) | MIT-licensed documentation/schema foundation; source bundle built (#53094023652); no executable runtime found in inspected tree. |
 | [ZERG-OBSERVATORY](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY) | MIT-licensed append-only JSONL ledger, SHA-256 chain, SQLite projection, schema checks, idempotent append, tamper detection and concurrent append tests. CI and independent package/SBOM/checksum build passed (#53093482516). No distributed transport or independent security certification. |
-- [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM)
-- [ZERG-STUDIO](https://github.com/HuffmanMainNode/ZERG-STUDIO)
-- [ZERG-CODING-STANDARD](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD)
-- [ZERG-CODING-MASTER](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER)
+| [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM) | MIT-licensed registry and component map; independently downloadable source bundle built (#53093992892). No executable runtime test suite found in inspected tree. |
+| [ZERG-STUDIO](https://github.com/HuffmanMainNode/ZERG-STUDIO) | MIT-licensed documentation and examples; independently downloadable source bundle built (#53094004226). |
+| [ZERG-CODING-STANDARD](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD) | MIT-licensed standards, examples and scripts; documentation validation and source bundle passed (#53094005597). |
+| [ZERG-CODING-MASTER](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER) | MIT-licensed registry/schema documentation; documentation validation and source bundle passed (#53094011749). |
 | [ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) | MIT-licensed filtered contract-scoped Git workspaces, Docker deny-all network/read-only root/non-root image/scoped mounts/resource limits, patch export and scope/symlink audit. Linux/Windows CI and independent package/SBOM/checksum build passed (#53093485936). Hosted CI mocks Docker; live daemon/adversarial escape tests and native Windows AppContainer/Linux Landlock backends remain open. |
 - [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace)
 - [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink)
-- [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI)
-- [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026)
+| [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | MIT-licensed project manifest and OSINT guide; project manifest validation and source bundle passed (#53094114128). |
+| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | MIT-licensed event/collection experiment; source bundle built (#53094099338). Collection manifest validation was pending at last check. |
 - [Halloween-OSINT-2026](https://github.com/HuffmanMainNode/Halloween-OSINT-2026)
 - [Halloween2-OSINT-2026](https://github.com/HuffmanMainNode/Halloween2-OSINT-2026)
-- [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT)
+| [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | MIT-licensed README/archive project; source bundle built (#53094112449). |
 
 ## Maintenance rule
 
@@ -164,8 +164,8 @@ Every future portfolio update must record the exact repository head, workflow ru
 The following main-branch workflows produced downloadable Actions artifacts. These are verified build artifacts, not permanent GitHub Releases; Actions retention is time-limited.
 
 | Repository | Verified run | Distribution | Artifact digest |
-| [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | [53093741920](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53093741920) | Rusty Linux x86-64 and Windows x86-64 binary packages, SHA-256 | Linux `sha256:bc2b20daaab27bf41ca88a1336a7cee2f284c0a9f2e9f1b751e25ebb47dc60ad`; Windows `sha256:ceb7ca48fe5cbb84cc81a01d5570f085038d2b28af983c27b2a4a9b665144906` |
 |---|---:|---|---|
+| [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | [53093741920](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53093741920) | Rusty Linux x86-64 and Windows x86-64 binary packages, SHA-256 | Linux `sha256:bc2b20daaab27bf41ca88a1336a7cee2f284c0a9f2e9f1b751e25ebb47dc60ad`; Windows `sha256:ceb7ca48fe5cbb84cc81a01d5570f085038d2b28af983c27b2a4a9b665144906` |
 | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | [53092775185](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53092775185) | Python sdist, wheel, SHA-256 | `sha256:f67da4337e263bf9ede9f6fee680722a47b44657bdae3f155ecbe9a6b8cc031a` |
 | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | [53092778789](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53092778789) | Python sdist, wheel, SHA-256 | `sha256:95c34280bc54548b6e400e5f1a52314c1f75bfd0af58c966c44214f4b30c6695` |
 | [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | [53093462612](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53093462612) | Python package, SBOM, SHA-256 | `sha256:2e4e69751bd3b07f6c62aa5db73d87b8e741912f56479fad820d528447e5b763` |
@@ -183,10 +183,27 @@ The following main-branch workflows produced downloadable Actions artifacts. The
 | [Huffman-Reverse-Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | [53093504495](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53093504495) | Source/documentation archive, SHA-256 | `sha256:8c000122e4fa515e0acec7e076ef31ca44ebc13dd88cd4b93e68b71da956fe28` |
 | [REVERSE-ENGINEER-EVERYTHING](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING) | [53093511548](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING/actions/runs/53093511548) | Source/documentation archive, SHA-256 | `sha256:37a5c178539e947669625826b63d8f3d63a47eeb25d9f8e880cfa3c3027ad627` |
 
+| [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM) | [53093992892](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM/actions/runs/53093992892) | Source/documentation archive, SHA-256 | `sha256:d95b31f3d9c92b951121f593dcbc170aec4875299168fb420f4a2e3634be30be` |
+| [ZERG-STUDIO](https://github.com/HuffmanMainNode/ZERG-STUDIO) | [53094004226](https://github.com/HuffmanMainNode/ZERG-STUDIO/actions/runs/53094004226) | Source/documentation archive, SHA-256 | `sha256:49cf87fe11c3ee536869c4ef77179753b67d1cfa83fad71fe2f96d5eb8f1a8ce` |
+| [ZERG-CODING-STANDARD](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD) | [53094005597](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD/actions/runs/53094005597) | Source/documentation archive, SHA-256 | `sha256:79d7c4f71a2de33b178ec39d0e529043d47f8b9d0ead96bf6b7579da5838c890` |
+| [ZERG-CODING-MASTER](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER) | [53094011749](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER/actions/runs/53094011749) | Source/documentation archive, SHA-256 | `sha256:75a1779e5e31997bc1f95e85020f3da8256cb3c992ff18c609ce5b35247ea326` |
+| [ZERG-FEEDBACK-ENGINE](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE) | [53094023652](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE/actions/runs/53094023652) | Source/documentation archive, SHA-256 | `sha256:347d5b9722c470538605c047a0238b3c27123e7c77564b021c21ae8ded80dee5` |
+| [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) | [53094075929](https://github.com/HuffmanMainNode/GateSmashers/actions/runs/53094075929) | Source/documentation archive, SHA-256 | `sha256:efc717a400ea681826524a6e294db146648c68816b244637163763cc81d33b45` |
+| [GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN) | [53094082239](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN/actions/runs/53094082239) | Source/documentation archive, SHA-256 | `sha256:f37301e85d8492ae4cb95f71e2bb1ac652d06dc460b467f2532eb04d2b4786ff` |
+| [HuffmanMainNode](https://github.com/HuffmanMainNode/HuffmanMainNode) | [53094089031](https://github.com/HuffmanMainNode/HuffmanMainNode/actions/runs/53094089031) | Source/documentation archive, SHA-256 | `sha256:f2a2d18f6d31a09b0c386f95df953bdda46c863eb580103956ec8cfd99c33a0a` |
+| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | [53094099338](https://github.com/HuffmanMainNode/Happy-Halloween-2026/actions/runs/53094099338) | Source/documentation archive, SHA-256 | `sha256:a27fc320ca4aa0dcb97badefa8e3afe6c07a1e6ca5bdfd28e771cd5fee7e143c` |
+| [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | [53094112449](https://github.com/HuffmanMainNode/Halloween-2026OSINT/actions/runs/53094112449) | Source/documentation archive, SHA-256 | `sha256:4885a17e71150198ac477116619d90e26f89be14f6237f78522da7c047fa02cb` |
+| [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | [53094114128](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI/actions/runs/53094114128) | Source/documentation archive, SHA-256 | `sha256:b91fdc44977c9b22036c51115f5e181d1336bcbaab5f04b7fa60c0c2ba727fed` |
+| [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | [53094120621](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology/actions/runs/53094120621) | Source/documentation archive, SHA-256 | `sha256:4e67f8862b168a31bad601c07e5c8b787a74839da4258a4062ff83764734ba01` |
+| [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) | [53094137228](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative/actions/runs/53094137228) | Source/documentation archive, SHA-256 | `sha256:81710ab1072a56a2dc96ea660a864584fa8024aa0e7634002db3bad88cd57ca2` |
+| [XQC-ZERG-CODING-PROFILE](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE) | [53094206984](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE/actions/runs/53094206984) | Source/documentation archive, SHA-256 | `sha256:89a3fdbb3b0c40f5c1192483012ab66c48a3785c45209eb5167ccc70c4668ac9` |
+
 Base Camp's Linux/Windows Rusty binary packaging is in progress on the latest source head. Huffman Protocol retains its experimental v0.1.0 prerelease; its current release asset is a ZIP containing the Python distributions and checksum manifest. No new permanent releases have been published in this pass.
 
 ## Licensing audit — 2027-01-01
 
-The audit found missing root license files in original repositories. MIT licenses have now been committed to OPEN-RESEARCH-GRID, REVERSE-ENGINEERING-TARGETS, REVERSE-ENGINEER-EVERYTHING, OPEN-DISTRIBUTED-AGENT-FABRIC, Huffman-Reverse-Intelligence, ZERG-TASK-CONTRACTS, ZERG-HIVE-CORE, ZERG-RESOURCE-GOVERNOR, ZERG-OBSERVATORY, ZERG-SAFE-WORKSPACES, ZERG-WORKER-KIT, and ZERG-AGENT-CONTINUITY-CENTER. MIT package metadata was added to Python projects where applicable. Existing MIT and Apache-2.0 licenses were preserved; no existing license was replaced.
+MIT root licenses have been committed to OPEN-RESEARCH-GRID, REVERSE-ENGINEERING-TARGETS, REVERSE-ENGINEER-EVERYTHING, OPEN-DISTRIBUTED-AGENT-FABRIC, Huffman-Reverse-Intelligence, ZERG-TASK-CONTRACTS, ZERG-HIVE-CORE, ZERG-RESOURCE-GOVERNOR, ZERG-OBSERVATORY, ZERG-SAFE-WORKSPACES, ZERG-WORKER-KIT, ZERG-AGENT-CONTINUITY-CENTER, ZERG-CODING-ECOSYSTEM, ZERG-STUDIO, ZERG-CODING-STANDARD, ZERG-CODING-MASTER, ZERG-FEEDBACK-ENGINE, GateSmashers, GATECRASHERS-ORIGIN, HuffmanMainNode, Happy-Halloween-2026, Halloween-2026OSINT, Coming-Soon-Project-AVI, Huffman-Public-Archive-Topology, HuffmanMainNode-Initiative, and XQC-ZERG-CODING-PROFILE. MIT package metadata was added to Python packages where applicable.
+
+Existing Apache-2.0, MIT and GPL-3.0 licenses were preserved. The OIF repositories declare Apache-2.0 in their LICENSE files and Python package metadata; other audited Apache-2.0 and MIT projects retain their existing terms. Empty repositories have no release package or license requirement until original content is added.
 
 This establishes repository-level license declarations for these original projects, not a completed third-party provenance audit. Dependencies, copied code, examples, data, and upstream components must retain their original license obligations and notices. Forks must not be blanket-relicensed.
