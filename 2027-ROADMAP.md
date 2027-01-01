@@ -91,3 +91,8 @@ Huffman Protocol commit `fe54b0bcff735ebbb127c28c6802e4b7525918de` passed the ex
 ### Open Intelligence Exchange cross-platform checkpoint
 
 Open Intelligence Exchange commit `4733657d6b82f4149b0b2a0d3cd3d6846c8b517f` passed all six Linux/Windows Python 3.11–3.13 jobs: [run #53086388871](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53086388871). The matrix exposed and helped correct a Windows SQLite handle-lifecycle defect. Transport and multi-node demonstration remain experimental and loopback-scoped; this does not establish WAN federation or automatic peer trust.
+
+
+### Project Lazarus OSINT cross-platform checkpoint
+
+Project Lazarus OSINT commit `4148cc0b8906a4105959f973e315376928a8bda4` passed all eight Linux/Windows Python 3.10–3.13 jobs in [run #53087359749](https://github.com/HuffmanMainNode/Project_Lazarus_OSINT/actions/runs/53087359749), including the read-only SQLite metadata audit. Data provenance, privacy, and publication authorization remain human-review gates; CI does not validate row-level truth.
