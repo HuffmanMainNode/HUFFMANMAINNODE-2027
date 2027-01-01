@@ -159,14 +159,8 @@ The following repositories were present in the public account inventory but have
 Every future portfolio update must record the exact repository head, workflow run, supported OS/Python matrix, release/tag state, and known limitations. Do not copy a passing run from an older commit to imply the current head is green. Do not describe a repository as a runtime unless source code and tests demonstrate that runtime.
 
 
-## Licensing audit — 2026-12-31
+## Licensing audit — 2027-01-01
 
-A root-tree check found no LICENSE or COPYING file in these public repositories:
-- OPEN-DISTRIBUTED-AGENT-FABRIC
-- ZERG-HIVE-CORE
-- ZERG-SAFE-WORKSPACES
-- ZERG-WORKER-KIT
-- ZERG-TASK-CONTRACTS
-- ZERG-RESOURCE-GOVERNOR
+The audit found missing root license files in original repositories. MIT licenses have now been committed to OPEN-RESEARCH-GRID, REVERSE-ENGINEERING-TARGETS, REVERSE-ENGINEER-EVERYTHING, OPEN-DISTRIBUTED-AGENT-FABRIC, Huffman-Reverse-Intelligence, ZERG-TASK-CONTRACTS, ZERG-HIVE-CORE, ZERG-RESOURCE-GOVERNOR, ZERG-OBSERVATORY, ZERG-SAFE-WORKSPACES, ZERG-WORKER-KIT, and ZERG-AGENT-CONTINUITY-CENTER. MIT package metadata was added to Python projects where applicable. Existing MIT and Apache-2.0 licenses were preserved; no existing license was replaced.
 
-Open-Intelligence-Exchange has a root MIT LICENSE. Public repository visibility is not an open-source license. The six no-license repositories must not be advertised as redistribution-ready until an OSI-approved license is selected and committed, and dependency/upstream notices are reviewed. Existing forks and vendored/upstream code must retain their original license obligations; do not blanket-relicense them.
+This establishes repository-level license declarations for these original projects, not a completed third-party provenance audit. Dependencies, copied code, examples, data, and upstream components must retain their original license obligations and notices. Forks must not be blanket-relicensed.
