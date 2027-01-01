@@ -143,6 +143,13 @@ The following repositories are reusable infrastructure components. Their current
 - **Status:** IN DEVELOPMENT
 - **Limit:** Windows hard CPU/memory Job Object enforcement, filesystem isolation, and network egress isolation are not implemented.
 
+#### ZERG-OBSERVATORY
+- **Repository:** https://github.com/HuffmanMainNode/ZERG-OBSERVATORY
+- **Known implementation:** Append-only JSONL event ledger with SHA-256 hash-chain verification, JSON Schema validation, SQLite query projection, index rebuild, idempotent append, tamper detection, bounded event size, and concurrent append tests.
+- **Latest CI evidence:** A raw jsonschema validation exception was escaping the public append API; it is now normalized to the ledger's LedgerError domain type. The full test suite and CLI entrypoint passed after the fix: https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/actions/runs/53091499259
+- **Status:** IN DEVELOPMENT
+- **Limit:** The hash chain does not independently prove authorship, trusted time, or completeness. No WAN transport or independent security certification is claimed.
+
 #### ZERG-SAFE-WORKSPACES
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES
 - **Known implementation:** Clean Git clone, contract-scoped filtered source view, Docker execution policy with network disabled, read-only root filesystem, non-root digest-pinned image, dropped capabilities, no-new-privileges, PID/CPU/memory limits, scoped read-write mounts, patch export, and scope/symlink audit.
