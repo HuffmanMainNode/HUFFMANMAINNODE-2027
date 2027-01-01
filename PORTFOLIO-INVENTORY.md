@@ -55,7 +55,6 @@ This inventory records the public repositories visible in the account search at 
 | [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive) | Inventory only; archive provenance and source licensing review pending. |
 | [Curated-Modern-OSINT-Tools](https://github.com/HuffmanMainNode/Curated-Modern-OSINT-Tools) | Inventory only; catalog/repository-link and licensing review pending. |
 | [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | Inventory only; detailed source audit pending. |
-| [Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | Listed above under active engineering; repeated here only as the OI exchange protocol foundation. |
 
 ## Distributed systems, ZERG, and mesh foundations
 
@@ -96,8 +95,6 @@ This inventory records the public repositories visible in the account search at 
 | [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | Inventory only; implementation status pending. |
 | [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace) | Inventory only; detailed source audit pending. |
 | [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | Inventory only; detailed source audit pending. |
-| [Huffman-Protocol](https://github.com/HuffmanMainNode/Huffman-Protocol) | Listed above under active engineering; public protocol and conformance project. |
-| [Huffman-Cyber-Observatory](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory) | Listed above under active engineering. |
 
 ## Fork-labelled, imported, and third-party-derived repositories
 
