@@ -10,6 +10,10 @@ The work is straightforward to describe and difficult to execute: investigate te
 
 This is not a repository-count contest. A project is not complete because its directory exists or its README sounds ambitious. Operational status must be earned.
 
+## AI-assisted development
+
+AI coding agents should start with [AGENTS.md](AGENTS.md), [AI-CAMPAIGN-CONTEXT.md](AI-CAMPAIGN-CONTEXT.md), and [llms.txt](llms.txt). Claude, Gemini and GitHub Copilot entrypoints are included. These files explain the campaign mission, repository boundaries, agent communication interfaces, evidence standards and security rules; they do not grant execution or repository permissions.
+
 ## What belongs here
 
 - A public index of projects and their verified status.
