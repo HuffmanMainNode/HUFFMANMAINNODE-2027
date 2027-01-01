@@ -71,3 +71,8 @@ This roadmap is intentionally revised as actual work and evidence accumulate.
 - ZERG Task Contracts, Hive Core, and Resource Governor project-index evidence now points to their newer Linux/Windows Python 3.11–3.13 matrix runs.
 - The public HRI repository remains a design/documentation project. Private HRI implementation work is not a public release and does not change the public status until a public implementation is published and verified.
 - No new public software release was created as part of this update.
+
+
+### Target registry descriptor hardening
+
+REVERSE-ENGINEERING-TARGETS commit `83debe01dc6957d7834c8e268f71d216944f31e8` passed exact-head run [#53084911647](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647), all six Linux/Windows Python 3.11–3.13 jobs. The loader now uses descriptor-based bounded reads, final-component no-follow opening where supported, regular-file checks, and modification metadata checks. These controls reduce risk but do not establish complete protection against all parent-path or filesystem races.
