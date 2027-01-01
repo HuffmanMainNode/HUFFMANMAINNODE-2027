@@ -160,3 +160,13 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Added worker heartbeat timestamps, existing-database migration, HEALTHY/STALE/UNKNOWN liveness, worker roster capacity reporting, and the non-mutating doctor diagnostics report.
 - Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53088203429
 - The runtime remains a local SQLite scheduler. It does not authenticate distributed human identities, certify worker competence, or automatically infer wellness from workload.
+
+
+## 2026-12-31 — Community intake normalization foundation
+
+- Open-Intelligence-Exchange added a bounded normalization contract for Discord, Telegram, and X message metadata.
+- Normalized records are fixed as UNTRUSTED, PENDING_REVIEW, and execution_authorized=false.
+- The normalizer bounds message size, attachment metadata, IDs, timestamps, and filenames. It does not authenticate webhooks, connect to platforms, download attachments, execute commands, or publish messages.
+- OIX adapter boundary: https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/blob/main/docs/COMMUNITY-CHANNEL-ADAPTERS.md
+- ODAF operating model now links this shared OIX intake foundation while keeping live social integrations explicitly unimplemented.
+- OIX exact-head Linux/Windows Python 3.11–3.13 CI remains pending at run #53088447681.
