@@ -190,6 +190,12 @@ These components are independently installable foundations with distinct respons
 - **License:** MIT.
 - **Status:** DOCUMENTATION / COMMUNITY FOUNDATION. It coordinates people and records; it does not replace project-owned issue trackers or provide a technical execution runtime.
 - **Validation boundary:** No CI run or independent schema-validation result was observed for latest commit 4f21acae22c17ed59d6c12887ad0a71109484677. Validate JSON examples against schemas and add a lightweight Linux/Windows data-pack check before marking verified.
+### Related and separately governed programs
+
+- **[GateSmashers](https://github.com/HuffmanMainNode/GateSmashers)** — independent open-source movement and Generation 01 cohort. Latest documentation validation #53114948748 and source bundle #53114948775 passed. Its current issue records 8 preliminary candidates, 0 admitted builds and 5 unassigned slots; portfolio presence does not admit a build. Candidate reconciliation remains open in [issue #1](https://github.com/HuffmanMainNode/GateSmashers/issues/1).
+- **[HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative)** — separately governed initiative and public coordination record. Documentation validation #53114944523 and source bundle #53114944497 passed. Token deployment, wallets, supply, allocations and financial activity remain unverified; see [issue #1](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative/issues/1).
+- **[GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN)** — historical archive/closeout, not a current movement or blanket code successor. Its documentation validation and source bundle passed in #53094082239. Preserve original repository ownership and identity boundaries.
+- **[ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM)** — MIT-licensed documentation and schema ecosystem index. Source/documentation bundle #53093992892 passed; this is not a live scheduler or agent runtime.
 ## Registration rule
 
 New projects are added only with a real repository URL, a concise description of the problem and function, an honest status, and links to available evidence. Planned work must be labelled planned. A repository with no working implementation must not be described as an operational system.
