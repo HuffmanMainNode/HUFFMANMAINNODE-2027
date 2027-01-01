@@ -68,6 +68,15 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
 - **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
 
+### 8. HUFFMAN CYBER OBSERVATORY (HCO)
+- **Repository:** https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory
+- **Category:** Defensive security / cryptography / software supply-chain evidence
+- **Purpose:** Local-first tooling for defensive file integrity, secret-candidate review, authenticated encryption, Ed25519 signatures, SBOM inventory, and vulnerability intelligence.
+- **Known implementation:** Local CLI and Python library; CISA KEV retrieval, optional bounded OSV.dev queries, redacted heuristic secret scanning, SHA-256 manifests, AES-256-GCM file encryption, Ed25519 signing, and CycloneDX/SPDX inventory/correlation.
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs, including wheel, sdist, and pinned Git install smoke tests: https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/actions/runs/53085628230
+- **Status:** IN DEVELOPMENT — mainline capabilities are not yet a published versioned release.
+- **Limitations:** Secret detection is heuristic; encryption buffers files up to 64 MiB; Windows private-key ACL enforcement is not implemented; file/path race hardening and independent security review remain open.
+
 ### 7. HUFFMAN DEFENSIVE INTELLIGENCE (HDI)
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence
 - **Category:** Local evidence integration / defensive intelligence
