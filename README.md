@@ -24,6 +24,10 @@ This is not a repository-count contest. A project is not complete because its di
 |---|---|---|
 | [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | A Linux-first research-to-implementation framework for documenting capabilities and developing independent alternatives. | Initial scaffold and automated CI verified; first capability reconstruction not yet established. |
 | [REVERSE-ENGINEER-EVERYTHING](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING) | Public campaign roadmap and target register. | Campaign repository published. |
+| [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Linux-first research workflow and validated target registry. | Python CLI and tests; latest observed CI run passed. |
+| [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Structured target and evidence registry. | Initial local validator and tests; initial CI passed. |
+| [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture for independently operated agent nodes. | Documentation only; no runtime released. |
+| [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Local-first reverse-engineering and binary-analysis workbench. | Pre-alpha design in open PR; no analysis engine released. |
 
 The [project index](PROJECT-INDEX.md) is the authoritative directory. Status is evidence-based and may change as projects are validated.
 
