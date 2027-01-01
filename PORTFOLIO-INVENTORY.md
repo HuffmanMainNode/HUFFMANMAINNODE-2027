@@ -3,7 +3,7 @@
 Snapshot date: 2026-12-31  
 Account: [HuffmanMainNode](https://github.com/HuffmanMainNode)
 
-This inventory records the public repositories visible in the account search at the snapshot date. It is a navigation and audit-coverage register, **not** a claim that every repository has been fully audited, is original code, is operational, or is release-ready.
+This is the campaign-scoped inventory for the current HuffmanMainNode engineering, ZERG, OIF, research, defensive-security, and related project families. It is not a complete account-wide list of every legacy, unrelated, archived, forked, or independently governed repository. It is a navigation and audit-coverage register, **not** a claim that every listed repository has been fully audited, is original code, is operational, or is release-ready. Unrelated initiatives and cold-storage originals remain separate.
 
 ## Audit-state vocabulary
 
