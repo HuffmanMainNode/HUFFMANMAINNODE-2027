@@ -52,7 +52,7 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Target registry / research operations
 - **Purpose:** Structured records for authorized reverse-engineering targets, evidence, scope, and research status.
 - **Known implementation:** Local JSON registry validator and CLI with descriptor-based bounded reads, final-component no-follow open where supported, regular-file and modification checks, duplicate-key rejection, and symlink refusal.
-- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53093790403
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix, package build, Twine check, and wheel install smoke tests passed: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53107451663
 - **License:** MIT (root LICENSE and package metadata committed).
 - **Distribution:** Source and wheel artifacts plus SHA-256 manifest built and uploaded; no permanent GitHub Release published yet.
 - **Status:** IN DEVELOPMENT
@@ -126,8 +126,8 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Linux workstation / developer infrastructure / agent engineering
 - **Purpose:** Independent local-first Linux terminal base for open-source development, DevOps, defensive security, passive OSINT, authorized reverse engineering, and user-composed agent teams.
 - **Known implementation:** Ubuntu/Debian apt installer with five profiles; curated tool, package and public-ecosystem manifests; Rusty Rust CLI for generating and inspecting agent identities, swarm composition plans and scoped task contracts. Rusty validates its strict supported TOML subset, rejects duplicate/unknown fields, checks types, bounds budgets, denies network/privilege by default, and enforces safe relative workspace paths including Windows-style path rejection on all platforms.
-- **Latest CI evidence:** Linux and Windows Rust formatting, unit tests, CLI install, installer tests, and manifest validation passed on exact commit `698c2c610dea792898920d8f03166cd972b943a6`: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53095350471
-- **Release artifacts:** Linux and Windows x86-64 Rusty packages built on the same commit: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53095350462. Artifact digests: Linux `sha256:2498ec2e72dfbfe203bdfcab8308dd7addea27d8482f1279418bfd4ab5693111`; Windows `sha256:19ca0e9cccf582fa4a7b8c3de230349601fe8acc919bd988ae301b26b33a4b02`.
+- **Latest CI evidence:** Linux and Windows Rust formatting, unit tests, CLI install, installer tests, and manifest validation passed on exact commit `fccb12326c2a433af95b8e2b24a8e78851601f09`: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53133204619
+- **Release artifacts:** Linux and Windows x86-64 Rusty packages built on the same commit: https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/actions/runs/53133204626. Artifact digests: Linux `sha256:09699d6ad2ad69030644beeeefb0ba16522162e0c59b8f405c5447ec3f23ca4a`; Windows `sha256:5023daf78d01d40f1277cf66d18185147207cc265384e4d29ae33b11917748b0`.
 - **License:** Apache-2.0.
 - **AI discovery:** Root AGENTS.md, llms.txt, CLAUDE.md, GEMINI.md and .github/copilot-instructions.md; docs/AGENT-COMMUNICATION.md defines the future message envelope, team roles, continuity and runtime acceptance gates. These are context/design files, not a live communication runtime.
 - **Task contract bridge:** Optional [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) command `zerg-contract import-rusty` converts validated Rusty task TOML to a schema-validated ZERG JSON contract. It grants no write, network, shell or secret permissions and requires human approval.
