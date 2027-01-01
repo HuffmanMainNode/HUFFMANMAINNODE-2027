@@ -73,13 +73,13 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence
 - **Category:** Reverse-engineering workbench / binary analysis
 - **Purpose:** Local-first, evidence-driven analysis workbench for authorized software, binary, firmware, protocol, and technical-artifact research.
-- **Known implementation:** Public pre-alpha design documentation and the Evidence-Guided Iterative Reconstruction (EGIR) research specification are in open PR #1.
-- **License:** MIT.
-- **Distribution:** Source/documentation bundle built: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53093504495.
-- **License:** MIT (root LICENSE committed).
-- **Validation:** Linux + Windows documentation checks passed both jobs: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53075936567
-- **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
-- **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
+- **Current public review:** [PR #4](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/pull/4) transfers the Apache-2.0 Rust/Python artifact-intake implementation from the private engineering workspace into the public repository.
+- **Implemented in review branch:** bounded read-only artifact intake, streaming SHA-256, ELF32/ELF64 metadata, PE32/PE32+ metadata, Python CLI and versioned JSON manifests; tests, SBOM and third-party license collection.
+- **License:** Apache-2.0 is present in the PR branch; merge is pending. The current default branch still needs the PR merged before this license decision becomes effective on main.
+- **Validation:** source-workspace exact code head passed Linux, Windows and supply-chain checks in run #53084966972. Public PR checks are pending on exact head; do not conflate the two.
+- **Status:** PRE-ALPHA — artifact-intake foundation under review, not a complete reverse-engineering engine.
+- **Not yet claimed:** disassembly, decompilation, CFG, dynamic analysis, sandboxing, universal format coverage, Ghidra/IDA equivalence, or benchmark superiority.
+- **Research target:** [T-0002 accessible multi-engine binary analysis workbench](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/blob/main/docs/T-0002-BINARY-ANALYSIS-WORKBENCH.md).
 
 ### 7. HUFFMAN DEFENSIVE INTELLIGENCE (HDI)
 - **Repository:** https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence
