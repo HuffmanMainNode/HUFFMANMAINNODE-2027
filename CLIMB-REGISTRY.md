@@ -1,0 +1,54 @@
+# Campaign Climb Registry
+
+**Campaign baseline:** 01.01A  
+**Baseline date:** 2027-01-01  
+**State:** evidence baseline recorded; not a stable software release.
+
+This registry numbers campaign climbs so progress can be compared, audited and upgraded without rewriting history. Individual repositories retain their own SemVer and release cadence.
+
+## Version stages
+
+| Version | Stage | Promotion gate |
+|---|---|---|
+| 01.01A | Baseline | Inventory, mission, evidence and blockers recorded |
+| 01.01B | Integration | Cross-project contracts and dependencies validated |
+| 01.01C | Hardening | Linux/Windows tests, security and supply-chain gates pass |
+| 01.01D | Release candidate | Exact candidate commit, artifacts, checksums and install/rollback verified |
+| 01.01 | Stable | Explicit owner approval and publication |
+| 01.02A | Next climb | New upgrade baseline after 01.01 |
+
+A stage is not a marketing grade. A failed gate blocks promotion.
+
+## Work-item identifiers
+
+- `CLIMB-0001` — campaign baseline and cross-project evidence.
+- `INT-0001` — integration and packaging consistency.
+- `SEC-0001` — Base Camp/Rusty bootstrap and platform hardening.
+- `SEC-0002` — HCO release workflow integrity and least privilege.
+- `VAL-0001` — community data-pack validation.
+- `GOV-0001` — licensing, attribution and redistribution readiness.
+- `REL-0001` — HRI first public release gate.
+
+IDs are permanent; states change only with recorded evidence.
+
+## Current public milestones
+
+| ID | Workstream | State | Public evidence |
+|---|---|---|---|
+| CLIMB-0001 | Establish 01.01A baseline | IN PROGRESS | This registry and the public portfolio index |
+| SEC-0001 | Base Camp bootstrap and Rusty Linux/Windows artifacts | IN PROGRESS | [PR #2](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP/pull/2) — draft; exact-head installer lifecycle checks are being completed |
+| SEC-0002 | HCO immutable action pins and tag-only attestations | VALIDATED | [PR #26](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/26) merged; Linux/Windows, OIX and reproducible-build checks passed |
+| INT-0001 | HCO build-system wheel update | IN PROGRESS | [PR #27](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/27) — exact-head checks pending |
+| VAL-0001 | Community data-pack validation | IN PROGRESS | [OPEN-SOURCE-COMMUNITY issue #1](https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY/issues/1) |
+| GOV-0001 | License and provenance review | IN PROGRESS | See each repository's LICENSE and third-party notices before reuse |
+| REL-0001 | HRI first release gate | BLOCKED | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) remains PRE-ALPHA; no permanent release is claimed |
+
+## Mission and operating standard
+
+Reverse-engineer lawfully using public documentation, published research and authorized systems; independently implement useful alternatives; publish reproducible open-source work that expands access and reduces gatekeeping.
+
+Engineering claims require exact commits, reproducible checks, dependency/license provenance, security boundaries and known limitations. No unsupported "military-grade" or certification claims. No project is called release-ready merely because its documentation or CI badge is green.
+
+## Upgrade record
+
+Every promotion records the previous baseline, target baseline, affected repositories, change class, exact commits, test evidence, migration/rollback, known risks and owner approval. Published tags and artifacts are immutable.
