@@ -43,3 +43,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: [run #53084911647](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647).
 - Updated the project index, public campaign README, target register, and roadmap with the verified commit and evidence.
 - The implementation does not claim complete protection against all parent-path or filesystem races.
+
+
+## 2026-12-31 — HDI cross-platform validation
+
+- Added HUFFMAN DEFENSIVE INTELLIGENCE to the public project index and portfolio overview.
+- Expanded HDI CI to Linux and Windows across Python 3.11–3.13 with pinned GitHub Actions.
+- Exact-head run [#53085502108](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence/actions/runs/53085502108) passed all six jobs.
+- Public status remains IN DEVELOPMENT: HDI provides local evidence adapters and durable local journal primitives, not WAN transport, distributed consensus, or automatic peer trust.
