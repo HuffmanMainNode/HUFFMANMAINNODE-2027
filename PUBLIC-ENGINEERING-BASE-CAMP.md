@@ -67,3 +67,11 @@ These features do not establish a complete enterprise dev team. Worker skill dec
 ## Private operations
 
 The private [REVERSE-ENGINEERING-BASE-CAMP](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-BASE-CAMP) is the internal continuity and operations headquarters. Its contents are not public. Public architecture, code, release assets, and contribution instructions belong in their respective public repositories.
+
+## Independent Linux workstation
+
+- Specification: [Public Linux Base Camp](PUBLIC-LINUX-BASE-CAMP-SPEC.md).
+- Planned repository: [Create HUFFMAN-LINUX-BASE-CAMP](https://github.com/new?name=HUFFMAN-LINUX-BASE-CAMP&description=Independent%20local-first%20Linux%20development%2C%20DevOps%2C%20defensive%20security%20and%20public-source%20OSINT%20workstation%20by%20HuffmanMainNode&visibility=public&license_template=apache-2.0).
+- Scope: independent local installs, beginner-to-expert profiles, reviewed open-source tool catalog, passive-first OSINT, defensive security, reverse-engineering integrations, reproducible updates, SBOM and signed release gates.
+- No user workstation is joined to a central swarm. No telemetry, remote shell, or automatic social publishing by default.
+- **Status:** specification published; repository and installer not yet created or released. The creation link opens GitHub's new-repository form; the owner must confirm repository creation.
