@@ -156,3 +156,16 @@ The following repositories were present in the public account inventory but have
 ## Maintenance rule
 
 Every future portfolio update must record the exact repository head, workflow run, supported OS/Python matrix, release/tag state, and known limitations. Do not copy a passing run from an older commit to imply the current head is green. Do not describe a repository as a runtime unless source code and tests demonstrate that runtime.
+
+
+## Licensing audit — 2026-12-31
+
+A root-tree check found no LICENSE or COPYING file in these public repositories:
+- OPEN-DISTRIBUTED-AGENT-FABRIC
+- ZERG-HIVE-CORE
+- ZERG-SAFE-WORKSPACES
+- ZERG-WORKER-KIT
+- ZERG-TASK-CONTRACTS
+- ZERG-RESOURCE-GOVERNOR
+
+Open-Intelligence-Exchange has a root MIT LICENSE. Public repository visibility is not an open-source license. The six no-license repositories must not be advertised as redistribution-ready until an OSI-approved license is selected and committed, and dependency/upstream notices are reviewed. Existing forks and vendored/upstream code must retain their original license obligations; do not blanket-relicense them.
