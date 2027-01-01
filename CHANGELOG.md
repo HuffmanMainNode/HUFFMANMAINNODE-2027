@@ -86,3 +86,13 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Fixed Ruff import ordering after the first regression run caught it.
 - Exact-head run [#53086388871](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53086388871) passed all six jobs.
 - Public portfolio index and README now record OIX's actual scope: experimental transport and multi-node harness remain loopback-scoped, with no WAN federation or automatic trust claim.
+
+
+## 2026-12-31 — Open Development Team Operating System
+
+- Added the enterprise open-development-team operating model to OPEN-DISTRIBUTED-AGENT-FABRIC.
+- Defined specialist work cells for architecture, product triage, engineering, DevOps, security, cryptography, QA, independent review, documentation, community, release/supply chain, and reliability/agent care.
+- Specified explicit human/agent/service identities, capability-aware fair scheduling, concurrency budgets, cooldown and maintenance states, durable handoffs, independent review, and evidence-gated delivery.
+- Defined Discord and Telegram community adapters and an approval-gated X publishing adapter. Social messages are untrusted inputs and cannot bypass the internal policy/approval plane.
+- Updated the project index and public portfolio README with accurate status boundaries.
+- The ODAF repository remains architecture/documentation only. No enterprise team runtime, scheduler extension, or social adapter has been implemented. No OSI-approved license is selected yet; open-source redistribution remains blocked pending license selection and third-party notice review.
