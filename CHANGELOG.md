@@ -199,3 +199,12 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Updated OIX with community intake/webhook/review inbox work in progress and exact-head CI pending; no live platform server or SDK adapter is claimed.
 - Updated ODAF architecture-only status and unresolved OSI license selection.
 - Inventory commit: f331958879437f1bf9188f62bec935653b010c94.
+
+
+## 2026-12-31 — Safe Workspaces orphan container cleanup
+
+- Fixed a container lifecycle gap: execution previously could discard the Docker container ID when the resource supervisor returned without a timeout report.
+- Execution now always verifies and removes a recorded container after supervisor exit. If Docker state or absence cannot be confirmed, the workspace remains ACTIVE for recovery.
+- Added tests for supervisor crash/missing report and concurrent container removal.
+- Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089984163
+- Live Docker daemon execution and adversarial escape tests remain unverified.
