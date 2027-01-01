@@ -208,3 +208,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Added tests for supervisor crash/missing report and concurrent container removal.
 - Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089984163
 - Live Docker daemon execution and adversarial escape tests remain unverified.
+
+
+## 2026-12-31 — Core stack license audit
+
+- Root-file review found no LICENSE/COPYING in OPEN-DISTRIBUTED-AGENT-FABRIC, ZERG-HIVE-CORE, ZERG-SAFE-WORKSPACES, ZERG-WORKER-KIT, ZERG-TASK-CONTRACTS, or ZERG-RESOURCE-GOVERNOR.
+- Open-Intelligence-Exchange has a root MIT LICENSE.
+- Public visibility is not a reuse license. The no-license repositories are not redistribution-ready until an OSI-approved license is selected, committed, and third-party notices are reviewed.
+- Upstream forks and third-party code must retain their own license obligations; no blanket relicensing.
