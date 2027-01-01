@@ -35,3 +35,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Refreshed the public campaign README and target register to match those verified changes.
 - HRI private PE32/PE32+ metadata work remains under development and has not been promoted to public capability status or release claims. The public HRI repository remains a pre-alpha design/documentation project until a public implementation is independently published and verified.
 - No new versioned releases were published by this update.
+
+
+## 2026-12-31 — Target registry descriptor hardening
+
+- REVERSE-ENGINEERING-TARGETS added descriptor-based bounded file reads, final-component no-follow open where supported, regular-file checks, modification metadata checks, and duplicate-key rejection.
+- Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: [run #53084911647](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647).
+- Updated the project index, public campaign README, target register, and roadmap with the verified commit and evidence.
+- The implementation does not claim complete protection against all parent-path or filesystem races.
