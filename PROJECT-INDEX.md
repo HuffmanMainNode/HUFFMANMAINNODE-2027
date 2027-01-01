@@ -1,6 +1,6 @@
 # Project Index
 
-This is the public directory of projects associated with the 2027 HuffmanMainNode program. A listing does not imply operational readiness. Follow each source repository for implementation details and release evidence. See [PORTFOLIO-INVENTORY](PORTFOLIO-INVENTORY.md) for the broader public account snapshot and per-repository audit coverage.
+This is the public directory of projects associated with the 2027 HuffmanMainNode program. A listing does not imply operational readiness. Follow each source repository for implementation details and release evidence. See [PORTFOLIO-INVENTORY](PORTFOLIO-INVENTORY.md) for the broader public account snapshot and per-repository audit coverage. Release packaging and publication gates are defined in [UNIVERSAL-RELEASE-STANDARD.md](UNIVERSAL-RELEASE-STANDARD.md).
 
 ## Status definitions
 
