@@ -32,6 +32,42 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Status:** IN DEVELOPMENT
 - **Note:** This is a campaign coordination repository, not a software capability release.
 
+
+### 3. OPEN-RESEARCH-GRID
+- **Repository:** https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID
+- **Category:** Research tooling / evidence-driven capability investigation
+- **Purpose:** Linux-first research workflow for identifying technology targets, studying public knowledge, mapping capabilities, and validating independent implementations.
+- **Known implementation:** Python package and CLI with registry validation and automated tests.
+- **Latest CI evidence:** https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53063090335 — latest observed run completed successfully.
+- **Status:** IN DEVELOPMENT
+- **Not yet claimed:** A complete reverse-engineering suite or production-ready universal analysis platform.
+
+### 4. REVERSE-ENGINEERING-TARGETS
+- **Repository:** https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS
+- **Category:** Target registry / research operations
+- **Purpose:** Structured records for authorized reverse-engineering targets, evidence, scope, and research status.
+- **Known implementation:** Local JSON registry validator and CLI with unit tests.
+- **Latest CI evidence:** https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53048660372 — initial CI run completed successfully.
+- **Status:** IN DEVELOPMENT
+- **Not yet claimed:** Automated collection, target scanning, source authenticity verification, or a multi-user service.
+
+### 5. OPEN-DISTRIBUTED-AGENT-FABRIC
+- **Repository:** https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC
+- **Category:** Distributed systems / agent infrastructure
+- **Purpose:** Architecture for independently operated nodes and policy-controlled distributed task execution.
+- **Known implementation:** Public architecture, protocol, threat-model, post-quantum strategy, roadmap, and ecosystem review documentation.
+- **Status:** IN DEVELOPMENT — documentation and architecture only; no operational runtime or node-to-node execution is released.
+- **Not yet claimed:** A functioning decentralized swarm, production security, or post-quantum implementation.
+
+### 6. HUFFMAN REVERSE INTELLIGENCE (HRI)
+- **Repository:** https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence
+- **Category:** Reverse-engineering workbench / binary analysis
+- **Purpose:** Local-first, evidence-driven analysis workbench for authorized software, binary, firmware, protocol, and technical-artifact research.
+- **Known implementation:** Public pre-alpha design documentation and the Evidence-Guided Iterative Reconstruction (EGIR) research specification are in open PR #1.
+- **Validation:** Documentation workflow run #4 passed: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53072503937
+- **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
+- **Not yet claimed:** Ghidra equivalence, decompilation support, architecture coverage, or benchmark superiority.
+
 ## Registration rule
 
 New projects are added only with a real repository URL, a concise description of the problem and function, an honest status, and links to available evidence. Planned work must be labelled planned. A repository with no working implementation must not be described as an operational system.
