@@ -26,21 +26,14 @@ AI coding agents should start with [AGENTS.md](AGENTS.md), [AI-CAMPAIGN-CONTEXT.
 
 | Project | Purpose | Current public status |
 |---|---|---|
-| [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | A Linux-first research-to-implementation framework for documenting capabilities and developing independent alternatives. | Initial scaffold and automated CI verified; first capability reconstruction not yet established. |
-| [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | Local-first Linux developer, DevOps, defensive-security, OSINT and Rusty agent-workbench foundation. | Ubuntu/Debian installer, five profiles, curated tool catalog, Rusty agent/swarm/task templates, and CI checks implemented; live AI execution runtime and signed release are not yet shipped. CI passed on commit `40686aec`; later documentation changes are pending exact-head CI. |
-| [REVERSE-ENGINEER-EVERYTHING](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING) | Public campaign roadmap and target register. | Campaign repository published. |
-| [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Linux-first research workflow and validated target registry. | Bounded JSON intake, duplicate-key rejection, file-change checks, stricter source URL parsing; Linux/Windows Python 3.10–3.12 matrix passed. |
-| [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Structured target and evidence registry. | Local validator with descriptor-based bounded reads, final-component no-follow open where supported, regular-file and modification checks, and duplicate-key rejection; Linux/Windows Python 3.11–3.13 matrix passed. |
-| [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Open, self-hostable enterprise development-team and distributed-agent architecture. | Team operating model published: specialist engineering cells, fair workload/cooldown, independent review, DevOps evidence gates, and approval-gated Discord/Telegram/X adapters. Architecture only; no runtime or social adapters yet. License selection remains a blocker. |
-| [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Local-first reverse-engineering and binary-analysis workbench. | Pre-alpha design in open PR; no analysis engine released. |
-| [Huffman Defensive Intelligence](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence) | Local evidence adapters and durable journal primitives. | Linux/Windows Python 3.11–3.13 matrix passed; local integration only, no WAN transport or distributed consensus. |
-| [Open Intelligence Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | Signed agent identity, encrypted message, evidence exchange, and community-channel intake security primitives. | Existing transport remains loopback-scoped. New Discord/Telegram/X normalization, webhook verification, and local review inbox are pending exact-head CI; no live platform server. |
-| [Huffman Cyber Observatory](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory) | Local-first defensive security, cryptography, and SBOM intelligence. | Linux/Windows Python 3.11–3.13 matrix and reproducible build verification passed; no versioned release published. |
-| [Huffman Protocol](https://github.com/HuffmanMainNode/Huffman-Protocol) | Protocol registry, conformance validation, and evidence verification. | Linux/Windows Python 3.11–3.13 and A2A adapter CI passed; v0.1.0 remains a prerelease. |
-| [ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) | Contract-scoped workspaces and Docker execution with resource limits and patch-scope audit. | Linux/Windows Python 3.11–3.13 unit matrix passed [run #53089984163](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089984163), including orphan-container cleanup after supervisor failure; hosted CI mocks Docker, so live daemon and adversarial escape tests remain open. |
-| [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | Worker skill manifests and evidence-based capability schema. | Schema-validation CI passed; no executable capability evidence store or reviewer identity service. |
+| [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | Linux-first research-to-implementation framework for documenting capabilities and developing independent alternatives. | Initial scaffold and automated CI verified; first capability reconstruction not yet established. |
+| [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | Local-first Linux developer, DevOps, defensive-security, OSINT and Rusty agent-workbench foundation. | Ubuntu/Debian installer, profiles, tool catalog, and Rusty local agent/team/task templates exist; live AI execution runtime and signed release are not yet shipped. |
+| [REVERSE-ENGINEER-EVERYTHING](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING) | Public campaign roadmap and target register. | Campaign repository published; not a software runtime. |
+| [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Linux-first research workflow and validated target registry. | Python package/CLI and bounded JSON validation exist; recent Linux/Windows CI and package checks passed. |
+| [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Structured target and evidence registry. | Local registry validator and CI exist; a curated regression fixture corpus remains to be built. |
+| [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Open, self-hostable enterprise development-team and distributed-agent architecture. | Architecture and operating model published; no operational runtime or live social adapters are claimed. |
 
-The [project index](PROJECT-INDEX.md) is the authoritative directory. The [public repository inventory](PORTFOLIO-INVENTORY.md) records the broader account snapshot and audit coverage, including projects whose detailed review is still pending. Status is evidence-based and may change as projects are validated.
+The [project index](PROJECT-INDEX.md) is the authoritative directory. The [public repository inventory](PORTFOLIO-INVENTORY.md) records broader account coverage and audit limitations. The [Public Pathway Execution Plan](PUBLIC-PATHWAY-EXECUTION-PLAN.md) records the next implementation gates for these seven repositories.
 
 ## Engineering before announcement
 
@@ -84,14 +77,3 @@ Material project decisions, releases, validation outcomes, and corrections shoul
 **One creator. Multiple projects. One public record of progress.**
 
 **Build Outside the Gate.**
-
-
-## Public engineering headquarters
-
-See the [Public Engineering Base Camp](PUBLIC-ENGINEERING-BASE-CAMP.md) for the open development-team mission, public repository navigation, verified implementation status, and the distinction between public materials and the private operational Base Camp.
-
-## Public Linux Base Camp
-
-The standalone Linux workstation specification is now published: [PUBLIC-LINUX-BASE-CAMP-SPEC.md](PUBLIC-LINUX-BASE-CAMP-SPEC.md).
-
-The public [`HUFFMAN-LINUX-BASE-CAMP` repository](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) now contains an Ubuntu/Debian apt installer, rookie/developer/security/research/full profiles, curated tool and ecosystem manifests, and the Rusty CLI for generating and inspecting agent identities, swarm compositions, and task contracts. Every installation is independent by default. Rusty does not yet execute AI agents or provide live swarm transport; strict schemas, sandboxed runtime, model adapters, update/rollback, signed releases, SBOM and independent security review remain open gates.
