@@ -52,10 +52,13 @@ The project index is updated when a project changes status. The changelog record
 
 ## Current baseline
 
-As of the initial portfolio publication:
-- OPEN-CAPABILITY-LAB has an initial scaffold and a recorded successful GitHub Actions run covering Python 3.11, 3.12, and 3.13.
-- Its first target capability reconstruction has not yet been established.
-- REVERSE-ENGINEER-EVERYTHING is the public campaign roadmap and target register.
-- No additional project is listed as operational without evidence.
+As of the latest campaign checkpoint:
+- OPEN-CAPABILITY-LAB has an initial scaffold and recorded successful CI evidence; its first target capability reconstruction has not yet been established.
+- OPEN-RESEARCH-GRID has a Python CLI, registry validation, tests, and a latest observed successful CI run.
+- REVERSE-ENGINEERING-TARGETS has an initial local validator and a successful initial CI run; persistent, automated collection and formal schema work remain open.
+- OPEN-DISTRIBUTED-AGENT-FABRIC has architecture and ecosystem documentation only; no runtime is released.
+- Huffman Reverse Intelligence (HRI) has a pre-alpha design PR and an EGIR research specification; no public analysis engine is implemented or released.
+- REVERSE-ENGINEER-EVERYTHING remains the public campaign roadmap and target register.
+- A passing documentation or unit-test workflow is not evidence of product equivalence, broad compatibility, or production readiness.
 
 This roadmap is intentionally revised as actual work and evidence accumulate.
