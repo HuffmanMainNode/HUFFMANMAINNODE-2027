@@ -12,21 +12,22 @@ The practical outcome is useful capabilities that independent people can inspect
 2. PROJECT-INDEX.md — authoritative project purposes and current statuses.
 3. PORTFOLIO-INVENTORY.md — broader public inventory, audit coverage, licensing and known limitations.
 4. ENGINEERING-STANDARD.md — quality and release expectations.
-5. The target repository's README.md, AGENTS.md, architecture, threat model, schemas and tests.
+5. UNIVERSAL-RELEASE-STANDARD.md — package classes, artifact requirements and release gates.
+6. The target repository's README.md, AGENTS.md, architecture, threat model, schemas and tests.
 
 ## Core system map
 | Layer | Public project | Responsibility / current boundary |
 |---|---|---|
 | Campaign | [HUFFMANMAINNODE-2027](https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027) | Mission, project index, status and evidence record; not an execution runtime. |
-| Linux workstation | [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | Ubuntu/Debian workstation installer, modular profiles, Rusty local CLI and user-authored agent/team/task configuration. No live AI runtime yet. |
+| Linux workstation | [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | Ubuntu/Debian installer, modular profiles, strict Rusty TOML validation and local agent/team/task configuration. Optional Rusty-to-ZERG task adapter exists; no live AI runtime yet. |
 | Research | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Bounded research records and local validation; not a universal crawler. |
 | Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Target, scope and evidence records; not an automatic scanner. |
 | Reverse engineering | [REVERSE-ENGINEER-EVERYTHING](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING) | Research mandate and roadmap; not a runtime. |
 | Binary analysis | [Huffman-Reverse-Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Local-first reverse-engineering workbench research; do not claim unreleased engines. |
 | Agent messaging | [Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | Signed identity/message and evidence exchange primitives; transport and trust remain bounded by its docs. |
 | Distributed architecture | [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture for independently operated nodes; no integrated distributed runtime currently. |
-| Task contracts | [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) | Versioned task and receipt schemas/validation; schema does not enforce OS permissions. |
-| Scheduling | [ZERG-HIVE-CORE](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) | Local worker registry, queue, dependencies, leases and lifecycle; not authenticated federation or proof of competence. |
+| Task contracts | [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) | Versioned task/receipt schemas, validation and strict `import-rusty` adapter; schema does not enforce OS permissions. |
+| Scheduling | [ZERG-HIVE-CORE](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) | Local worker registry, queue, dependencies, leases and lifecycle; now has a tested Rusty-contract-to-local-queue admission path. Not authenticated federation or proof of competence. |
 | Resource controls | [ZERG-RESOURCE-GOVERNOR](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR) | Local process supervision and supported resource limits; platform gaps remain documented. |
 | Workspaces | [ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) | Contract-scoped workspace/execution foundation; not a complete OS sandbox. |
 | Worker capabilities | [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | Declarative skill and capability evidence states; no competence certification. |
@@ -36,6 +37,10 @@ The practical outcome is useful capabilities that independent people can inspect
 | Protocol conformance | [Huffman-Protocol](https://github.com/HuffmanMainNode/Huffman-Protocol) | Protocol manifests and conformance/evidence validation; not a universal trust authority. |
 | Defensive security | [Huffman-Cyber-Observatory](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory) | Local security and supply-chain tooling; inspect exact limitations and release state. |
 | Capability research | [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | Research-to-implementation workflow; no completed capability reconstruction implied. |
+
+## Verified local task-admission path
+
+Base Camp Rusty can validate a task TOML file; ZERG Task Contracts can convert it to canonical JSON and validate the schema; ZERG Hive can validate the JSON again and admit it into its local SQLite queue. The integration test is maintained in ZERG-HIVE-CORE. This is **queue admission only**: no worker is started, no model is invoked, no command is executed, and no runtime permissions are granted. See the [universal release standard](UNIVERSAL-RELEASE-STANDARD.md) and the consumer-side [Hive integration test](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/blob/main/tests/test_rusty_contract_integration.py).
 
 This is a navigation map, not a claim that all components are integrated. PROJECT-INDEX.md and each repository's current source/CI are authoritative.
 
