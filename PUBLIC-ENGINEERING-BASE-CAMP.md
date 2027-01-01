@@ -38,6 +38,10 @@ Hive currently provides a local SQLite scheduler, role/adapter and required-capa
 
 These features do not establish a complete enterprise dev team. Worker skill declarations are not verified competence. Timed cooldown is an operator-configured scheduling pause, not adaptive fatigue or health detection; quarantine remains operator-controlled. There is no complete worker execution adapter, OS sandbox, tamper-evident Observatory integration, secure social adapter, or multi-host scheduler yet.
 
+## Secure execution boundary
+
+[ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) now pins its Task Contracts and Resource Governor dependencies to exact Git commits. It provides filtered workspace views and a Docker execution policy with digest-pinned non-root images, deny-all network, read-only root/view, scoped write mounts, dropped capabilities, no-new-privileges, and resource limits. It rejects tracked symlinks overlapping declared scopes. All six Linux/Windows Python 3.11–3.13 unit jobs passed [run #53089369674](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/actions/runs/53089369674). Docker is mocked in hosted CI; live-daemon and adversarial escape tests remain outstanding. Windows native AppContainer and Linux Landlock backends are not implemented.
+
 ## New capability-evidence foundation
 
 [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) now publishes a capability-evidence schema and anti-fabrication lifecycle rules. It distinguishes claimed, observed, independently verified, disputed, expired, and revoked evidence. The schema fixture and seven tests passed all six Linux/Windows Python 3.11–3.13 jobs: [run #53088694634](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53088694634). This is a validated schema contract, not a deployed evidence store or cryptographic reviewer identity service.
