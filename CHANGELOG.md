@@ -170,3 +170,14 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - OIX adapter boundary: https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/blob/main/docs/COMMUNITY-CHANNEL-ADAPTERS.md
 - ODAF operating model now links this shared OIX intake foundation while keeping live social integrations explicitly unimplemented.
 - OIX exact-head Linux/Windows Python 3.11–3.13 CI remains pending at run #53088447681.
+
+
+### Community webhook authentication primitives — in verification
+
+- Added Discord HTTP interaction Ed25519 verification over timestamp + raw body, including a configurable freshness window and body bound.
+- Added Telegram webhook secret-token constant-time comparison.
+- Added X webhook HMAC-SHA256 verification over raw body, OAuth2-first/legacy fallback, and signed CRC challenge validation before generating a response token.
+- Added tests for valid signatures, tampering, stale timestamps, invalid secrets, invalid CRC tokens, and credential precedence.
+- Updated OIX adapter documentation with official platform requirements and cost constraints. X API is pay-per-use; manual human-approved publishing remains the no-API-cost fallback.
+- Exact-head OIX Linux/Windows Python 3.11–3.13 CI is pending at run #53088872528. Do not mark these helpers verified until all six jobs pass.
+- Live HTTP server, replay/deduplication persistence, platform SDK integrations, moderation queue, and outbound publisher remain unimplemented.
