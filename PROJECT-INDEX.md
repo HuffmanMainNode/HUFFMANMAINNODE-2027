@@ -150,7 +150,7 @@ These components are independently installable foundations with distinct respons
 - **Repository:** https://github.com/HuffmanMainNode/ZERG-HIVE-CORE
 - **License:** MIT.
 - **Implementation:** Local SQLite scheduler, worker registration, dependency graph, transactional leases, conflict-aware claims, signed Ed25519 receipt acceptance, event history, worker lifecycle and health diagnostics.
-- **Integration:** A consumer-side test imports a Rusty task via ZERG Task Contracts, validates it, and admits it into Hive's local queue. The Linux/Windows Python 3.11–3.13 matrix passed on exact commit `1b347210e50f76b81dca7f2357b07eb63623baca` ([run 53096026309](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53096026309)). Independent Python package, SBOM and checksum build passed ([package run 53096025408](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53096025408)).
+- **Integration:** A consumer-side test imports a Rusty task via ZERG Task Contracts, validates it, and admits it into Hive's local queue. The Linux/Windows Python 3.11–3.13 matrix passed on exact commit `7aa63ef4b9d595332875ca7ddf56704fecf2db1f` ([run 53096141860](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53096141860)). Independent Python package, SBOM and checksum build passed ([package run 53096141899](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53096141899)).
 - **Limit:** Queue admission and lease lifecycle do not start workers, invoke models or execute tasks. Capability matching relies on operator-provided declarations; principal type is metadata, not authentication. No federation or proof of competence.
 
 #### ZERG-RESOURCE-GOVERNOR
