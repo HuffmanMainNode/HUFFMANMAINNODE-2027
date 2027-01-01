@@ -95,7 +95,7 @@ This inventory records the public repositories visible in the account search at 
 | [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | MIT-licensed README/archive project; source bundle built (#53094112449). |
 | [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | MIT-licensed project manifest and OSINT guide; manifest validation and source bundle passed (#53094114128). |
 | [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace) | Inventory only; detailed source audit pending. |
-| [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | Android application with public-domain terms in LICENSE.md. Existing release pipeline builds two unsigned replicas, compares APK/AAB bytes, and attests the verified outputs. Latest Android CI run was cancelled (#44985291151); prior successful Android CI #42694097175. A new tagged release build has not been run. |
+| [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | Archived/read-only Android application with public-domain terms in LICENSE.md. Existing release pipeline builds two unsigned replicas, compares APK/AAB bytes, and attests the verified outputs. Latest Android CI run was cancelled (#44985291151); prior successful Android CI #42694097175. No new release candidate can be prepared while the repository remains archived. |
 
 ## Fork-labelled, imported, and third-party-derived repositories
 
