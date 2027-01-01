@@ -20,7 +20,8 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Research tooling / developer infrastructure
 - **Purpose:** Provide a reusable, Linux-first workflow for investigating documented capabilities and independently implementing, testing, benchmarking, and releasing legitimate open alternatives.
 - **Known implementation:** Python package and CLI scaffold with dossier creation and structural validation commands.
-- **Evidence:** Linux + Windows matrix passed all six jobs across Python 3.11–3.13: https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53074872251
+- **Evidence:** Linux + Windows matrix passed all six jobs across Python 3.11–3.13; independent source/wheel, SBOM and checksum package built and installed successfully: https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53093462612
+- **License:** MIT.
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** A completed target capability reconstruction, production readiness, or equivalence to any proprietary product.
 - **Next milestone:** Select and document a first concrete capability target with evidence, licensing review, a capability contract, and acceptance criteria.
@@ -29,6 +30,8 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING
 - **Category:** Campaign roadmap / public target register
 - **Purpose:** Public campaign mandate and roadmap for identifying and developing open alternatives.
+- **License:** MIT.
+- **Distribution:** Independently downloadable source/documentation bundle built: https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING/actions/runs/53093511548
 - **Status:** IN DEVELOPMENT
 - **Note:** This is a campaign coordination repository, not a software capability release.
 
@@ -59,7 +62,9 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC
 - **Category:** Distributed systems / agent infrastructure
 - **Purpose:** Architecture for independently operated nodes and policy-controlled distributed task execution.
-- **Known implementation:** Public architecture, protocol, threat-model, post-quantum strategy, roadmap, and ecosystem review documentation. Added an enterprise open-development-team operating model covering specialist work cells, human/agent identity boundaries, fair workload allocation, cooldown/maintenance, independent review, DevOps evidence gates, and approval-gated Discord, Telegram, and X adapters. OIX has a bounded, untrusted community-message normalizer, Discord Ed25519/Telegram secret-token/X HMAC-CRC verification primitives, and a local SQLite review inbox that never grants execution authority; no live platform server or bot adapter is implemented.
+- **Known implementation:** Public architecture, protocol, threat-model, post-quantum strategy, roadmap, and ecosystem review documentation.
+- **License:** MIT.
+- **Distribution:** Source/documentation bundle built: https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC/actions/runs/53093505589. Added an enterprise open-development-team operating model covering specialist work cells, human/agent identity boundaries, fair workload allocation, cooldown/maintenance, independent review, DevOps evidence gates, and approval-gated Discord, Telegram, and X adapters. OIX has a bounded, untrusted community-message normalizer, Discord Ed25519/Telegram secret-token/X HMAC-CRC verification primitives, and a local SQLite review inbox that never grants execution authority; no live platform server or bot adapter is implemented.
 - **Status:** IN DEVELOPMENT — architecture and documentation only; no operational runtime, team scheduler, social adapters, or node-to-node execution is released. An MIT license is now present at the repository root; operational implementation remains architecture-only.
 - **Next milestone:** Consolidate the existing ZERG contracts, Hive scheduler, Resource Governor, Observatory, OIX, and Open-Swarm interfaces; implement a tested roster and fair scheduler without creating a duplicate orchestration stack.
 - **Not yet claimed:** A functioning decentralized swarm, production security, or post-quantum implementation.
@@ -69,6 +74,8 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Category:** Reverse-engineering workbench / binary analysis
 - **Purpose:** Local-first, evidence-driven analysis workbench for authorized software, binary, firmware, protocol, and technical-artifact research.
 - **Known implementation:** Public pre-alpha design documentation and the Evidence-Guided Iterative Reconstruction (EGIR) research specification are in open PR #1.
+- **License:** MIT.
+- **Distribution:** Source/documentation bundle built: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53093504495.
 - **License:** MIT (root LICENSE committed).
 - **Validation:** Linux + Windows documentation checks passed both jobs: https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53075936567
 - **Status:** IN DEVELOPMENT — design only; no public analysis engine is implemented or released.
