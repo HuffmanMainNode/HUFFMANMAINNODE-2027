@@ -46,8 +46,8 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Repository:** https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS
 - **Category:** Target registry / research operations
 - **Purpose:** Structured records for authorized reverse-engineering targets, evidence, scope, and research status.
-- **Known implementation:** Local JSON registry validator and CLI with duplicate-key rejection, bounded reads (1 MiB + 1 byte), symlink refusal, and unit tests.
-- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs on the bounded-input hardening commit: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084292196
+- **Known implementation:** Local JSON registry validator and CLI with descriptor-based bounded reads, final-component no-follow open where supported, regular-file and modification checks, duplicate-key rejection, and symlink refusal.
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix passed all six jobs on the bounded-input hardening commit: https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** Automated collection, target scanning, source authenticity verification, or a multi-user service.
 
