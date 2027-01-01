@@ -182,6 +182,14 @@ These components are independently installable foundations with distinct respons
 - **Evidence:** Worker Kit schema validation passed: https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53088694634. Independently downloadable source/documentation bundles built for Worker Kit and Continuity Center ([Worker Kit](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/actions/runs/53093493330), [Continuity](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/actions/runs/53093500969)).
 - **Limit:** No executable continuity service, capability-evidence store, cryptographic reviewer identity, reviewer authorization service or Hive scheduling integration.
 
+### 13. OPEN-SOURCE-COMMUNITY
+- **Repository:** https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY
+- **Category:** Community coordination / contributor onboarding / shared data pack
+- **Purpose:** Public entry point for contributors, project navigation, task and challenge intake, governance, evidence standards, and reusable community coordination records.
+- **Known contents:** Getting-started and contribution guides, code of conduct, governance, project map, task/challenge/evidence intake, JSON Schemas, templates, examples, status/maturity standards, operations and security guidance.
+- **License:** MIT.
+- **Status:** DOCUMENTATION / COMMUNITY FOUNDATION. It coordinates people and records; it does not replace project-owned issue trackers or provide a technical execution runtime.
+- **Validation boundary:** No CI run or independent schema-validation result was observed for latest commit 4f21acae22c17ed59d6c12887ad0a71109484677. Validate JSON examples against schemas and add a lightweight Linux/Windows data-pack check before marking verified.
 ## Registration rule
 
 New projects are added only with a real repository URL, a concise description of the problem and function, an honest status, and links to available evidence. Planned work must be labelled planned. A repository with no working implementation must not be described as an operational system.
