@@ -165,7 +165,7 @@ The following main-branch workflows produced downloadable Actions artifacts. The
 
 | Repository | Verified run | Distribution | Artifact digest |
 |---|---:|---|---|
-| [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | [53092775185](https://github.com/HuffmanNode/OPEN-RESEARCH-GRID/actions/runs/53092775185) | Python sdist, wheel, SHA-256 | `sha256:f67da4337e263bf9ede9f6fee680722a47b44657bdae3f155ecbe9a6b8cc031a` |
+| [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | [53092775185](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53092775185) | Python sdist, wheel, SHA-256 | `sha256:f67da4337e263bf9ede9f6fee680722a47b44657bdae3f155ecbe9a6b8cc031a` |
 | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | [53092778789](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53092778789) | Python sdist, wheel, SHA-256 | `sha256:95c34280bc54548b6e400e5f1a52314c1f75bfd0af58c966c44214f4b30c6695` |
 | [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | [53093462612](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53093462612) | Python package, SBOM, SHA-256 | `sha256:2e4e69751bd3b07f6c62aa5db73d87b8e741912f56479fad820d528447e5b763` |
 | [Huffman-Defensive-Intelligence](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence) | [53093466584](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence/actions/runs/53093466584) | Python package, SBOM, SHA-256 | `sha256:edfe6c2a5063c976969b3c5176665b9379b12737384035b48a7cfe79c5a5b6ba` |
