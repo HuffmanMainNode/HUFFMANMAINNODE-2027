@@ -93,3 +93,5 @@ Material project decisions, releases, validation outcomes, and corrections shoul
 ## Campaign versioning
 
 - [01.01A Climb Registry](CLIMB-REGISTRY.md) — evidence-backed baseline, numbered work items and upgrade gates.
+
+- [01.01A Evidence Index](EVIDENCE-INDEX.md) — exact commits and CI evidence for the reviewed campaign repositories.
