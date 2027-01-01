@@ -53,7 +53,7 @@ This inventory records the public repositories visible in the account search at 
 | [OIF-Collective-Intelligence](https://github.com/HuffmanMainNode/OIF-Collective-Intelligence) | Inventory only; detailed source audit pending. |
 | [OIF-Systems-Intelligence](https://github.com/HuffmanMainNode/OIF-Systems-Intelligence) | Inventory only; detailed source audit pending. |
 | [OIF-Model-Intelligence](https://github.com/HuffmanMainNode/OIF-Model-Intelligence) | Inventory only; detailed source audit pending. |
-| [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive) | Inventory only; archive provenance and source licensing review pending. |
+| [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive) | MIT applies to original repository materials; release remains blocked pending provenance and redistribution-rights review for archived legal books and third-party source material. No universal archive package is published. |
 | [Curated-Modern-OSINT-Tools](https://github.com/HuffmanMainNode/Curated-Modern-OSINT-Tools) | MIT-licensed catalog and submodule manifest; catalog-only archive built (#53094709242). External tool submodules are not vendored and retain their own licenses; this is not a universal bundle of those tools. |
 | [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | MIT-licensed public archive/topology documentation and scripts; source bundle built (#53094120621). |
 
@@ -89,13 +89,13 @@ This inventory records the public repositories visible in the account search at 
 | [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) | MIT-licensed initiative documentation and scripts; license scope clarified, documentation validation and source bundle passed (#53094137228). Participating repositories retain their own licenses. |
 | [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) | Independent movement/governance and generation documentation; MIT license and source bundle added (#53094075929). Runtime audit remains separate. |
 | [GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN) | Historical project archive and lessons learned; MIT license and source bundle added (#53094082239). Archive/evidence provenance remains subject to source review. |
-| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | MIT-licensed event/collection experiment; source bundle built (#53094099338). Collection manifest validation was pending at last check. |
+| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | MIT-licensed event/collection experiment; source bundle and collection manifest validation both passed (#53094099338, #53094099328). |
 | [Halloween-OSINT-2026](https://github.com/HuffmanMainNode/Halloween-OSINT-2026) | Apache-2.0 OSINT project; independent Python package, SBOM, SHA-256 and clean-wheel smoke-test pipeline passed (#53094430583). |
 | [Halloween2-OSINT-2026](https://github.com/HuffmanMainNode/Halloween2-OSINT-2026) | Empty or near-empty repository at snapshot; no capability claim. |
 | [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | MIT-licensed README/archive project; source bundle built (#53094112449). |
 | [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | MIT-licensed project manifest and OSINT guide; manifest validation and source bundle passed (#53094114128). |
 | [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace) | Inventory only; detailed source audit pending. |
-| [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | Inventory only; detailed source audit pending. |
+| [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | Android application with public-domain terms in LICENSE.md. Existing release pipeline builds two unsigned replicas, compares APK/AAB bytes, and attests the verified outputs. Latest Android CI run was cancelled (#44985291151); prior successful Android CI #42694097175. A new tagged release build has not been run. |
 
 ## Fork-labelled, imported, and third-party-derived repositories
 
@@ -129,7 +129,7 @@ Repositories whose names indicate a fork, test fork, or imported upstream are no
 The following repositories were present in the public account inventory but have not yet received a full source-level audit in this pass:
 
 | [Curated-Modern-OSINT-Tools](https://github.com/HuffmanMainNode/Curated-Modern-OSINT-Tools) | MIT-licensed catalog and submodule manifest; catalog-only archive built (#53094709242). External tool submodules are not vendored and retain their own licenses; this is not a universal bundle of those tools. |
-- [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive)
+| [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive) | MIT applies to original repository materials; release remains blocked pending provenance and redistribution-rights review for archived legal books and third-party source material. No universal archive package is published. |
 | [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | MIT-licensed public archive/topology documentation and scripts; source bundle built (#53094120621). |
 - [OIF-Cyber-Intelligence](https://github.com/HuffmanMainNode/OIF-Cyber-Intelligence)
 - [OIF-Conformance-Lab](https://github.com/HuffmanMainNode/OIF-Conformance-Lab)
@@ -147,9 +147,9 @@ The following repositories were present in the public account inventory but have
 | [ZERG-CODING-MASTER](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER) | MIT-licensed registry/schema documentation; documentation validation and source bundle passed (#53094011749). |
 | [ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) | MIT-licensed filtered contract-scoped Git workspaces, Docker deny-all network/read-only root/non-root image/scoped mounts/resource limits, patch export and scope/symlink audit. Linux/Windows CI and independent package/SBOM/checksum build passed (#53093485936). Hosted CI mocks Docker; live daemon/adversarial escape tests and native Windows AppContainer/Linux Landlock backends remain open. |
 - [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace)
-- [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink)
+| [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | Android application with public-domain terms in LICENSE.md. Existing release pipeline builds two unsigned replicas, compares APK/AAB bytes, and attests the verified outputs. Latest Android CI run was cancelled (#44985291151); prior successful Android CI #42694097175. A new tagged release build has not been run. |
 | [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | MIT-licensed project manifest and OSINT guide; manifest validation and source bundle passed (#53094114128). |
-| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | MIT-licensed event/collection experiment; source bundle built (#53094099338). Collection manifest validation was pending at last check. |
+| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | MIT-licensed event/collection experiment; source bundle and collection manifest validation both passed (#53094099338, #53094099328). |
 | [Halloween-OSINT-2026](https://github.com/HuffmanMainNode/Halloween-OSINT-2026) | Apache-2.0 OSINT project; independent Python package, SBOM, SHA-256 and clean-wheel smoke-test pipeline passed (#53094430583). |
 - [Halloween2-OSINT-2026](https://github.com/HuffmanMainNode/Halloween2-OSINT-2026)
 | [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | MIT-licensed README/archive project; source bundle built (#53094112449). |
@@ -191,7 +191,7 @@ The following main-branch workflows produced downloadable Actions artifacts. The
 | [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) | [53094075929](https://github.com/HuffmanMainNode/GateSmashers/actions/runs/53094075929) | Source/documentation archive, SHA-256 | `sha256:efc717a400ea681826524a6e294db146648c68816b244637163763cc81d33b45` |
 | [GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN) | [53094082239](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN/actions/runs/53094082239) | Source/documentation archive, SHA-256 | `sha256:f37301e85d8492ae4cb95f71e2bb1ac652d06dc460b467f2532eb04d2b4786ff` |
 | [HuffmanMainNode](https://github.com/HuffmanMainNode/HuffmanMainNode) | [53094089031](https://github.com/HuffmanMainNode/HuffmanMainNode/actions/runs/53094089031) | Source/documentation archive, SHA-256 | `sha256:f2a2d18f6d31a09b0c386f95df953bdda46c863eb580103956ec8cfd99c33a0a` |
-| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | [53094099338](https://github.com/HuffmanMainNode/Happy-Halloween-2026/actions/runs/53094099338) | Source/documentation archive, SHA-256 | `sha256:a27fc320ca4aa0dcb97badefa8e3afe6c07a1e6ca5bdfd28e771cd5fee7e143c` |
+| [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | MIT-licensed event/collection experiment; source bundle and collection manifest validation both passed (#53094099338, #53094099328). |
 | [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | [53094112449](https://github.com/HuffmanMainNode/Halloween-2026OSINT/actions/runs/53094112449) | Source/documentation archive, SHA-256 | `sha256:4885a17e71150198ac477116619d90e26f89be14f6237f78522da7c047fa02cb` |
 | [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | MIT-licensed project manifest and OSINT guide; manifest validation and source bundle passed (#53094114128). |
 | [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | MIT-licensed public archive/topology documentation and scripts; source bundle built (#53094120621). |
