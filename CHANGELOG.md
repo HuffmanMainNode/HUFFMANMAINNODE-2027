@@ -120,3 +120,11 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Expanded Project Lazarus OSINT CI to Linux and Windows across Python 3.10–3.13.
 - Exact-head run [#53087359749](https://github.com/HuffmanMainNode/Project_Lazarus_OSINT/actions/runs/53087359749) passed all eight jobs, including the read-only SQLite metadata audit.
 - Database provenance, accuracy, privacy, and publication authorization remain separate human-review gates; aggregate metadata and passing tests do not validate individual records.
+
+
+## 2026-12-31 — Protocol Helios cross-platform validation
+
+- Expanded the offline catalog validator workflow to Linux and Windows across Python 3.11–3.13.
+- Removed the unnecessary pip cache setting because the dependency-free repository has no requirements file or pyproject.toml.
+- Exact-head run [#53087506914](https://github.com/HuffmanMainNode/Protocol-Helios/actions/runs/53087506914) passed all six jobs.
+- Catalog validation remains offline; it does not confirm that upstream repositories are currently available or authentic.
