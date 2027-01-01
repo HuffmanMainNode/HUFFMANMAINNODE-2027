@@ -42,7 +42,7 @@ IDs are permanent; states change only with recorded evidence.
 | SEC-0002 | HCO immutable action pins and tag-only attestations | MERGED — MAIN CI PASSED | [PR #26](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/26) merged; Linux/Windows, OIX and reproducible-build checks passed |
 | INT-0001 | HCO build-system wheel update | MERGED — MAIN CI PASSED | [PR #27](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory/pull/27) merged; Linux/Windows, OIX and reproducible-build checks passed |
 | VAL-0001 | Community data-pack validation | VALIDATED — MAIN CI PASSED | [PR #2](https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY/pull/2) merged; run #53201222920 passed Linux and Windows |
-| GOV-0001 | License and provenance review | IN PROGRESS | See each repository's LICENSE and third-party notices before reuse |
+| GOV-0001 | License and provenance review | IN PROGRESS | MIT LICENSE files are present in six repositories; verify author intent, source provenance and third-party/dependency notices before redistribution |
 | REL-0001 | HRI first release gate | BLOCKED | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) remains PRE-ALPHA; no permanent release is claimed |
 
 ## Mission and operating standard
