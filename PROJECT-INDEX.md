@@ -87,7 +87,17 @@ This is the public directory of projects associated with the 2027 HuffmanMainNod
 - **Status:** IN DEVELOPMENT
 - **Not yet claimed:** WAN transport, distributed consensus, production PKI, automatic peer trust, or an independent security audit.
 
-### 9. ZERG execution foundations
+### 9. HUFFMAN PROTOCOL
+- **Repository:** https://github.com/HuffmanMainNode/Huffman-Protocol
+- **Category:** Protocol registry / conformance and evidence verification
+- **Purpose:** Machine-readable protocol manifests, local conformance vectors, evidence packages, and interoperability profiles.
+- **Known implementation:** Python CLI/library for registry, conformance-vector, and evidence-package validation; optional A2A 1.0 AgentCard adapter.
+- **Latest CI evidence:** Linux + Windows Python 3.11–3.13 matrix and A2A adapter jobs passed all eight jobs: https://github.com/HuffmanMainNode/Huffman-Protocol/actions/runs/53086739793
+- **Status:** IN DEVELOPMENT
+- **Release note:** v0.1.0 exists as a prerelease with one ZIP asset; inspect the asset's contents and installability before promotion.
+- **Not yet claimed:** A security certification, trust authority, universal protocol standard, or production interoperability guarantee.
+
+### 10. ZERG execution foundations
 
 The following repositories are reusable infrastructure components. Their current local capabilities are real, but they are not yet a federated distributed swarm. The CI links below refer to the latest recorded full Linux/Windows matrix runs for the listed commits.
 
