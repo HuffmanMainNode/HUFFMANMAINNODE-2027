@@ -189,3 +189,13 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 - Every stored record remains UNTRUSTED and execution_authorized=false, even after an APPROVED moderation decision. Approval does not execute work or grant tool permissions.
 - Added actor/reason decision records, bounded pending listing, SQLite transactions, and POSIX database-file permissions.
 - Exact-head OIX Linux/Windows Python 3.11–3.13 CI is pending; live webhook servers, authenticated moderator identity, platform SDK adapters, and outbound publishing remain unimplemented.
+
+
+## 2026-12-31 — Public repository inventory refresh
+
+- Updated ZERG-HIVE-CORE audit status with verified capability matching, queue aging, explicit principal disclosure, timed/manual cooldown, worker health/roster, and doctor diagnostics.
+- Updated ZERG-SAFE-WORKSPACES with its actual Docker policy, patch audit scope, CI evidence, and explicit absence of live Docker/adversarial escape testing.
+- Updated ZERG-WORKER-KIT with capability-evidence schema and seven-test CI evidence; no evidence store or cryptographic reviewer identity is claimed.
+- Updated OIX with community intake/webhook/review inbox work in progress and exact-head CI pending; no live platform server or SDK adapter is claimed.
+- Updated ODAF architecture-only status and unresolved OSI license selection.
+- Inventory commit: f331958879437f1bf9188f62bec935653b010c94.
