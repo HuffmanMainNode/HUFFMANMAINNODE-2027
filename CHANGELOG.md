@@ -134,3 +134,12 @@ Material changes to the public portfolio are recorded here. Project-specific imp
 
 - Capability-aware worker dispatch and hourly queue aging passed all six Linux/Windows Python 3.11–3.13 jobs on exact-head run #53087479931: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087479931
 - Subsequent worker lifecycle, cooldown, roster, and CLI changes are separate work and remain pending exact-head CI. Earlier failures were investigated; the cooldown claim path was corrected to return no task rather than raising for a temporarily ineligible worker.
+
+
+### ZERG-HIVE-CORE worker lifecycle and roster verified
+
+- Added auditable worker lifecycle states for cooldown, maintenance, quarantine, offline, draining, and retirement. State changes require an operator reason and cannot be applied while active leases remain.
+- Added worker roster reporting for declared capabilities, active leases, concurrency limits, and available slots.
+- Added CLI commands for worker lifecycle state and roster visibility.
+- Exact-head Linux/Windows Python 3.11–3.13 matrix passed all six jobs: https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53087674813
+- Cooldown remains operator-controlled; automated workload-based cooldown policy and independent worker competence verification are future work.
