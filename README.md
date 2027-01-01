@@ -42,6 +42,7 @@ These projects predate the seven-repository pathway and retain their own purpose
 - [HuffmanMainNode Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) — the public record for the proposed account-tokenization initiative. It is a documentation and coordination project, not a software runtime or proof of any token deployment.
 - [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) — the independent open-source movement and Generation 01 build program. Its 13-build target is a cohort plan, not a claim that all 13 builds are complete.
 - [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) — a separate pre-alpha reverse-engineering workbench; current public scope and limitations are recorded in the [Project Index](PROJECT-INDEX.md).
+- [Open Source Community](https://github.com/HuffmanMainNode/OPEN-SOURCE-COMMUNITY) — public contributor coordination, onboarding, task intake, governance, and reusable community data pack; it does not replace project-owned engineering records.
 
 The [Project Index](PROJECT-INDEX.md) remains the authoritative directory for the wider registered portfolio, including OIX, HDI, HCO, Huffman Protocol and the ZERG execution foundations. The [public repository inventory](PORTFOLIO-INVENTORY.md) records broader account coverage and audit limitations. The [Public Pathway Execution Plan](PUBLIC-PATHWAY-EXECUTION-PLAN.md) records implementation gates for the seven-repository pathway.
 
