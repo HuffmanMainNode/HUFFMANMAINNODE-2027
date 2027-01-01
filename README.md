@@ -24,16 +24,26 @@ AI coding agents should start with [AGENTS.md](AGENTS.md), [AI-CAMPAIGN-CONTEXT.
 
 ## Current projects
 
+The following seven repositories form the current public pathway established on 2026-12-31 and 2027-01-01. The statuses below describe the known implementation boundaries, not production readiness.
+
 | Project | Purpose | Current public status |
 |---|---|---|
-| [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | Linux-first research-to-implementation framework for documenting capabilities and developing independent alternatives. | Initial scaffold and automated CI verified; first capability reconstruction not yet established. |
-| [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | Local-first Linux developer, DevOps, defensive-security, OSINT and Rusty agent-workbench foundation. | Ubuntu/Debian installer, profiles, tool catalog, and Rusty local agent/team/task templates exist; live AI execution runtime and signed release are not yet shipped. |
-| [REVERSE-ENGINEER-EVERYTHING](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING) | Public campaign roadmap and target register. | Campaign repository published; not a software runtime. |
-| [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Linux-first research workflow and validated target registry. | Python package/CLI and bounded JSON validation exist; recent Linux/Windows CI and package checks passed. |
-| [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Structured target and evidence registry. | Local registry validator and CI exist; a curated regression fixture corpus remains to be built. |
-| [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Open, self-hostable enterprise development-team and distributed-agent architecture. | Architecture and operating model published; no operational runtime or live social adapters are claimed. |
+| [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | Research-to-implementation framework for documenting capabilities and developing independent alternatives. | Python scaffold, dossier validation and package/CI checks exist; first capability reconstruction remains unproven. |
+| [HUFFMAN-LINUX-BASE-CAMP](https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP) | Local-first Linux developer, DevOps, defensive-security, OSINT and agent-workbench foundation. | Installer, manifests and Rusty task/agent configuration CLI exist; full TOML compatibility, live AI execution, sandboxed workers and inter-agent runtime remain unimplemented. |
+| [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Open enterprise development-team and distributed-agent architecture. | Architecture and operating model published; operational team scheduler, node runtime and live social adapters are not released. |
+| [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Local research workflow and validated target registry. | Python package/CLI and bounded JSON validation exist; a full research-record lifecycle remains a next milestone. |
+| [REVERSE-ENGINEER-EVERYTHING](https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING) | Public reverse-engineering campaign roadmap and target register. | Campaign coordination repository; not a reverse-engineering runtime. |
+| [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Structured target and evidence registry. | Local registry validator and CI exist; curated provenance-backed regression fixtures remain a next milestone. |
 
-The [project index](PROJECT-INDEX.md) is the authoritative directory. The [public repository inventory](PORTFOLIO-INVENTORY.md) records broader account coverage and audit limitations. The [Public Pathway Execution Plan](PUBLIC-PATHWAY-EXECUTION-PLAN.md) records the next implementation gates for these seven repositories.
+## Related public programs
+
+These projects predate the seven-repository pathway and retain their own purposes and governance boundaries:
+
+- [HuffmanMainNode Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) — the public record for the proposed account-tokenization initiative. It is a documentation and coordination project, not a software runtime or proof of any token deployment.
+- [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) — the independent open-source movement and Generation 01 build program. Its 13-build target is a cohort plan, not a claim that all 13 builds are complete.
+- [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) — a separate pre-alpha reverse-engineering workbench; current public scope and limitations are recorded in the [Project Index](PROJECT-INDEX.md).
+
+The [Project Index](PROJECT-INDEX.md) remains the authoritative directory for the wider registered portfolio, including OIX, HDI, HCO, Huffman Protocol and the ZERG execution foundations. The [public repository inventory](PORTFOLIO-INVENTORY.md) records broader account coverage and audit limitations. The [Public Pathway Execution Plan](PUBLIC-PATHWAY-EXECUTION-PLAN.md) records implementation gates for the seven-repository pathway.
 
 ## Engineering before announcement
 
