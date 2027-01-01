@@ -55,3 +55,11 @@ No campaign-wide stable release or HRI permanent release is claimed. A green CI 
 | [Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | `3cf63c969d7914d6dae2f7d7a7b45d7c34b1f43e` | [OIX CI](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53093655433); [package build](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/actions/runs/53093655423) — passed | Shared interoperability contract |
 
 A refreshed root-file check confirms the six ZERG/agent-fabric repositories above have MIT LICENSE files with the same content blob SHA `47efc493c9ad22ebbdcd344e90a7f1ccb5009998`. This records declared license-file presence only. Source provenance, copied/generated code, dependency compatibility and third-party notices remain under GOV-0001 review.
+
+
+## HRI release workflow post-merge evidence
+
+- Release workflow hardening PR #7 merged at `73422848cfbcf6546e0ec8e5c9708d008df56e13`. Exact PR-head run [#53203501915](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203501915) passed Ubuntu/Windows, supply-chain and wheel reproducibility. Release package run [#53203501968](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203501968) passed Linux/Windows package builds and skipped tag-only attestation/draft-release on PR validation.
+- Post-merge main run [#53203702477](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203702477) passed Ubuntu/Windows, supply-chain and wheel reproducibility. Source/documentation bundle [#53203702421](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/actions/runs/53203702421) passed.
+- HRI PR #8 merged docs at `cf7f35c01247d5c81fe217db1075587de7cec1dd`.
+- HRI remains PRE-ALPHA; no versioned release or tag exists. Clean-host installation, artifact/checksum/SBOM/license inspection and first tag-only provenance attestation remain open release gates.
